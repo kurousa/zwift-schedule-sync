@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Genie (3.7 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] The Big Ring / Classique
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nDate: 2026-12-28\nR
+ outes:\n- The Big Ring (https://zwiftinsider.com/route/the-big-ring/)\n- C
+ lassique (https://zwiftinsider.com/route/classique/)\nSwap time: 00:00 Pac
+ ific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/robopac
+ er-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Two Bridges Loop / The Fan Flats
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nDate: 2026-12-29\nR
+ outes:\n- Two Bridges Loop (https://zwiftinsider.com/route/two-bridges-loo
+ p/)\n- The Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\nSwap
+  time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftins
+ ider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Sand and Sequoias / Greater London Flat
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nDate: 2026-12-30\nR
+ outes:\n- Sand and Sequoias (https://zwiftinsider.com/route/sand-and-sequo
+ ias/)\n- Greater London Flat (https://zwiftinsider.com/route/greater-londo
+ n-flat/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: ht
+ tps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Watopia’s Waistband / Suki’s Playground
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nDate: 2026-12-31\nR
+ outes:\n- Watopia’s Waistband (https://zwiftinsider.com/route/watopias-w
+ aistband/)\n- Suki’s Playground (https://zwiftinsider.com/route/sukis-pl
+ ayground/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: 
+ https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Big Flat 8 / Suki’s Playground
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nDate: 2027-01-01\nR
+ outes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)\n- Suki
+ ’s Playground (https://zwiftinsider.com/route/sukis-playground/)\nSwap t
+ ime: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsid
+ er.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Big Flat 8 / Richmond Circuit
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nDate: 2027-01-02\nR
+ outes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)\n- Richm
+ ond Circuit (https://zwiftinsider.com/route/richmond-circuit/)\nSwap time:
+  00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.c
+ om/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Big Flat 8 / The Fan Flats
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nDate: 2027-01-03\nR
+ outes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)\n- The F
+ an Flats (https://zwiftinsider.com/route/the-fan-flats/)\nSwap time: 00:00
+  Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/rob
+ opacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Tick Tock / London Calling
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-04 
+ to 2027-01-06\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-t
+ ock/)\n- London Calling (https://zwiftinsider.com/route/london-calling/)\n
+ Swap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwif
+ tinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Tick Tock / Montmartre Mixer
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-07 
+ to 2027-01-08\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-t
+ ock/)\n- Montmartre Mixer (https://zwiftinsider.com/route/montmartre-mixer
+ /)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://
+ zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Tick Tock / Island Outskirts
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-09 
+ to 2027-01-10\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-t
+ ock/)\n- Island Outskirts (https://zwiftinsider.com/route/island-outskirts
+ /)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://
+ zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Triple Flat Loops / R.G.V
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-11 
+ to 2027-01-13\nRoutes:\n- Triple Flat Loops (https://zwiftinsider.com/rout
+ e/triple-flat-loops/)\n- R.G.V (https://zwiftinsider.com/route/rgv/)\nSwap
+  time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftins
+ ider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Triple Flat Loops / Innsbruckring
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-14 
+ to 2027-01-15\nRoutes:\n- Triple Flat Loops (https://zwiftinsider.com/rout
+ e/triple-flat-loops/)\n- Innsbruckring (https://zwiftinsider.com/route/inn
+ sbruckring/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source
+ : https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Triple Flat Loops / Three Village Loop
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-16 
+ to 2027-01-17\nRoutes:\n- Triple Flat Loops (https://zwiftinsider.com/rout
+ e/triple-flat-loops/)\n- Three Village Loop (https://zwiftinsider.com/rout
+ e/three-village-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSched
+ ule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Beach Island Loop / Astoria Line 8
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-18 
+ to 2027-01-20\nRoutes:\n- Beach Island Loop (https://zwiftinsider.com/rout
+ e/beach-island-loop/)\n- Astoria Line 8 (https://zwiftinsider.com/route/as
+ toria-line-8/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sour
+ ce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/beach-island-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Beach Island Loop / Classique Reverse
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-21 
+ to 2027-01-22\nRoutes:\n- Beach Island Loop (https://zwiftinsider.com/rout
+ e/beach-island-loop/)\n- Classique Reverse (https://zwiftinsider.com/route
+ /classique-reverse/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedul
+ e source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/beach-island-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Beach Island Loop / Sacre Bleu
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-23 
+ to 2027-01-24\nRoutes:\n- Beach Island Loop (https://zwiftinsider.com/rout
+ e/beach-island-loop/)\n- Sacre Bleu (https://zwiftinsider.com/route/sacre-
+ bleu/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: http
+ s://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/beach-island-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Watts of the Wild / Bridges and Boardwalks
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-25 
+ to 2027-01-27\nRoutes:\n- Watts of the Wild (https://zwiftinsider.com/rout
+ e/watts-of-the-wild/)\n- Bridges and Boardwalks (https://zwiftinsider.com/
+ route/bridges-and-boardwalks/)\nSwap time: 00:00 Pacific Time / 08:00 UTC
+ \n\nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Watts of the Wild / Greatest London Flat
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-28 
+ to 2027-01-29\nRoutes:\n- Watts of the Wild (https://zwiftinsider.com/rout
+ e/watts-of-the-wild/)\n- Greatest London Flat (https://zwiftinsider.com/ro
+ ute/greatest-london-flat/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nS
+ chedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Genie 3.7 W/kg] Watts of the Wild / Island Hopper
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-genie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Genie
+DESCRIPTION:Zwift RoboPacer: Genie (3.7 W/kg\, Cat B)\nPeriod: 2027-01-30 
+ to 2027-01-31\nRoutes:\n- Watts of the Wild (https://zwiftinsider.com/rout
+ e/watts-of-the-wild/)\n- Island Hopper (https://zwiftinsider.com/route/isl
+ and-hopper/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source
+ : https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+END:VCALENDAR

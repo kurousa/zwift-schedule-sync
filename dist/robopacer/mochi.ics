@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Mochi (1.4 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Beach Island Loop / Classique
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nDate: 2026-12-28\nR
+ outes:\n- Beach Island Loop (https://zwiftinsider.com/route/beach-island-l
+ oop/)\n- Classique (https://zwiftinsider.com/route/classique/)\nSwap time:
+  00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.c
+ om/robopacer-schedule/
+URL:https://zwiftinsider.com/route/beach-island-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Watts of the Wild / Cobbled Climbs
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nDate: 2026-12-29\nR
+ outes:\n- Watts of the Wild (https://zwiftinsider.com/route/watts-of-the-w
+ ild/)\n- Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climbs/)\n
+ Swap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwif
+ tinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Tempus Fugit / The Fan Flats
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nDate: 2026-12-30\nR
+ outes:\n- Tempus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n- T
+ he Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\nSwap time: 0
+ 0:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com
+ /robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Waisted 8 / Farmland Loop
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nDate: 2026-12-31\nR
+ outes:\n- Waisted 8 (https://zwiftinsider.com/route/waisted-8/)\n- Farmlan
+ d Loop (https://zwiftinsider.com/route/farmland-loop/)\nSwap time: 00:00 P
+ acific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/robop
+ acer-schedule/
+URL:https://zwiftinsider.com/route/waisted-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Ocean Lava Cliffside Loop / Farmland Loop
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nDate: 2027-01-01\nR
+ outes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider.com/route/ocean-
+ lava-cliffside-loop/)\n- Farmland Loop (https://zwiftinsider.com/route/far
+ mland-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source
+ : https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Ocean Lava Cliffside Loop / Cobbled Climbs
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nDate: 2027-01-02\nR
+ outes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider.com/route/ocean-
+ lava-cliffside-loop/)\n- Cobbled Climbs (https://zwiftinsider.com/route/co
+ bbled-climbs/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sour
+ ce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Ocean Lava Cliffside Loop / The Fan Flats
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nDate: 2027-01-03\nR
+ outes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider.com/route/ocean-
+ lava-cliffside-loop/)\n- The Fan Flats (https://zwiftinsider.com/route/the
+ -fan-flats/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source
+ : https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Volcano Flat / Tour of Tewit Well
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-04 
+ to 2027-01-06\nRoutes:\n- Volcano Flat (https://zwiftinsider.com/route/vol
+ cano-flat/)\n- Tour of Tewit Well (https://zwiftinsider.com/route/tour-of-
+ tewit-well/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source
+ : https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Volcano Flat / Croissant
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-07 
+ to 2027-01-08\nRoutes:\n- Volcano Flat (https://zwiftinsider.com/route/vol
+ cano-flat/)\n- Croissant (https://zwiftinsider.com/route/croissant/)\nSwap
+  time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftins
+ ider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Volcano Flat / Park Perimeter Loop
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-09 
+ to 2027-01-10\nRoutes:\n- Volcano Flat (https://zwiftinsider.com/route/vol
+ cano-flat/)\n- Park Perimeter Loop (https://zwiftinsider.com/route/park-pe
+ rimeter-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sour
+ ce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Flat Route / Casse-Pattes
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-11 
+ to 2027-01-13\nRoutes:\n- Flat Route (https://zwiftinsider.com/route/flat-
+ route/)\n- Casse-Pattes (https://zwiftinsider.com/route/casse-pattes/)\nSw
+ ap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwifti
+ nsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Flat Route / Richmond Circuit
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-14 
+ to 2027-01-15\nRoutes:\n- Flat Route (https://zwiftinsider.com/route/flat-
+ route/)\n- Richmond Circuit (https://zwiftinsider.com/route/richmond-circu
+ it/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https:
+ //zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Flat Route / Sleepless City
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-16 
+ to 2027-01-17\nRoutes:\n- Flat Route (https://zwiftinsider.com/route/flat-
+ route/)\n- Sleepless City (https://zwiftinsider.com/route/sleepless-city/)
+ \nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zw
+ iftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Sugar Cookie / Chasing the Sun
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-18 
+ to 2027-01-20\nRoutes:\n- Sugar Cookie (https://zwiftinsider.com/route/sug
+ ar-cookie/)\n- Chasing the Sun (https://zwiftinsider.com/route/chasing-the
+ -sun/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: http
+ s://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Sugar Cookie / Classique Reverse
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-21 
+ to 2027-01-22\nRoutes:\n- Sugar Cookie (https://zwiftinsider.com/route/sug
+ ar-cookie/)\n- Classique Reverse (https://zwiftinsider.com/route/classique
+ -reverse/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: 
+ https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Sugar Cookie / Knights of the Roundabout
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-23 
+ to 2027-01-24\nRoutes:\n- Sugar Cookie (https://zwiftinsider.com/route/sug
+ ar-cookie/)\n- Knights of the Roundabout (https://zwiftinsider.com/route/k
+ nights-of-the-roundabout/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nS
+ chedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Volcano Circuit / Island Hopper
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-25 
+ to 2027-01-27\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route/
+ volcano-circuit/)\n- Island Hopper (https://zwiftinsider.com/route/island-
+ hopper/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: ht
+ tps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Volcano Circuit / London Flat
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-28 
+ to 2027-01-29\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route/
+ volcano-circuit/)\n- London Flat (https://zwiftinsider.com/route/london-fl
+ at/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https:
+ //zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Mochi 1.4 W/kg] Volcano Circuit / Island Outskirts
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-mochi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Mochi
+DESCRIPTION:Zwift RoboPacer: Mochi (1.4 W/kg\, Cat D)\nPeriod: 2027-01-30 
+ to 2027-01-31\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route/
+ volcano-circuit/)\n- Island Outskirts (https://zwiftinsider.com/route/isla
+ nd-outskirts/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sour
+ ce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+END:VCALENDAR

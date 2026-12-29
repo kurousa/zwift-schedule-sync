@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Miguel (1.8 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Tempus Fugit / The Fan Flats
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2026-12-28\n
+ Routes:\n- Tempus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n- 
+ The Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\nSwap time: 
+ 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.co
+ m/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Waisted 8 / London Calling
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2026-12-29\n
+ Routes:\n- Waisted 8 (https://zwiftinsider.com/route/waisted-8/)\n- London
+  Calling (https://zwiftinsider.com/route/london-calling/)\nSwap time: 00:0
+ 0 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/ro
+ bopacer-schedule/
+URL:https://zwiftinsider.com/route/waisted-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Ocean Lava Cliffside Loop / Cobbled Climbs
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2026-12-30\n
+ Routes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider.com/route/ocean
+ -lava-cliffside-loop/)\n- Cobbled Climbs (https://zwiftinsider.com/route/c
+ obbled-climbs/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sou
+ rce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Volcano Flat / BRAEk-fast Crits and Grits
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2026-12-31\n
+ Routes:\n- Volcano Flat (https://zwiftinsider.com/route/volcano-flat/)\n- 
+ BRAEk-fast Crits and Grits (https://zwiftinsider.com/route/braek-fast-crit
+ s-and-grits/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sourc
+ e: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Flat Route / BRAEk-fast Crits and Grits
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2027-01-01\n
+ Routes:\n- Flat Route (https://zwiftinsider.com/route/flat-route/)\n- BRAE
+ k-fast Crits and Grits (https://zwiftinsider.com/route/braek-fast-crits-an
+ d-grits/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: h
+ ttps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Flat Route / The Fan Flats
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2027-01-02\n
+ Routes:\n- Flat Route (https://zwiftinsider.com/route/flat-route/)\n- The 
+ Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\nSwap time: 00:0
+ 0 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/ro
+ bopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Flat Route / Cobbled Climbs
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2027-01-03\n
+ Routes:\n- Flat Route (https://zwiftinsider.com/route/flat-route/)\n- Cobb
+ led Climbs (https://zwiftinsider.com/route/cobbled-climbs/)\nSwap time: 00
+ :00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/
+ robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Sugar Cookie / Royal Pump Room 8
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-04
+  to 2027-01-06\nRoutes:\n- Sugar Cookie (https://zwiftinsider.com/route/su
+ gar-cookie/)\n- Royal Pump Room 8 (https://zwiftinsider.com/route/royal-pu
+ mp-room-8/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source:
+  https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Sugar Cookie / Sacre Bleu
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-07
+  to 2027-01-08\nRoutes:\n- Sugar Cookie (https://zwiftinsider.com/route/su
+ gar-cookie/)\n- Sacre Bleu (https://zwiftinsider.com/route/sacre-bleu/)\nS
+ wap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwift
+ insider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Sugar Cookie / Castle to Castle
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-09
+  to 2027-01-10\nRoutes:\n- Sugar Cookie (https://zwiftinsider.com/route/su
+ gar-cookie/)\n- Castle to Castle (https://zwiftinsider.com/route/castle-to
+ -castle/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: h
+ ttps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Volcano Circuit / Champs-Élysées
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-11
+  to 2027-01-13\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route
+ /volcano-circuit/)\n- Champs-Élysées (https://zwiftinsider.com/route/cha
+ mps-elysees/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sourc
+ e: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Volcano Circuit / Innsbruckring
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-14
+  to 2027-01-15\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route
+ /volcano-circuit/)\n- Innsbruckring (https://zwiftinsider.com/route/innsbr
+ uckring/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: h
+ ttps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Volcano Circuit / Rooftop Rendezvous
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-16
+  to 2027-01-17\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route
+ /volcano-circuit/)\n- Rooftop Rendezvous (https://zwiftinsider.com/route/r
+ ooftop-rendezvous/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule
+  source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] The Big Ring / Issendorf Express
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-18
+  to 2027-01-20\nRoutes:\n- The Big Ring (https://zwiftinsider.com/route/th
+ e-big-ring/)\n- Issendorf Express (https://zwiftinsider.com/route/issendor
+ f-express/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source:
+  https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] The Big Ring / Greater London Flat
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-21
+  to 2027-01-22\nRoutes:\n- The Big Ring (https://zwiftinsider.com/route/th
+ e-big-ring/)\n- Greater London Flat (https://zwiftinsider.com/route/greate
+ r-london-flat/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sou
+ rce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] The Big Ring / Douce France
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-23
+  to 2027-01-24\nRoutes:\n- The Big Ring (https://zwiftinsider.com/route/th
+ e-big-ring/)\n- Douce France (https://zwiftinsider.com/route/douce-france/
+ )\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://z
+ wiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Two Bridges Loop / Mech Isle Loop
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-25
+  to 2027-01-27\nRoutes:\n- Two Bridges Loop (https://zwiftinsider.com/rout
+ e/two-bridges-loop/)\n- Mech Isle Loop (https://zwiftinsider.com/route/mec
+ h-isle-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sourc
+ e: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Two Bridges Loop / Classique
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-28
+  to 2027-01-29\nRoutes:\n- Two Bridges Loop (https://zwiftinsider.com/rout
+ e/two-bridges-loop/)\n- Classique (https://zwiftinsider.com/route/classiqu
+ e/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https:/
+ /zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Miguel 1.8 W/kg] Two Bridges Loop / Flatland Loop
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-miguel@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
+DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-30
+  to 2027-01-31\nRoutes:\n- Two Bridges Loop (https://zwiftinsider.com/rout
+ e/two-bridges-loop/)\n- Flatland Loop (https://zwiftinsider.com/route/flat
+ land-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source:
+  https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Yumi (2.9 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Sugar Cookie / Richmond Circuit
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2026-12-28\nRo
+ utes:\n- Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n- Ri
+ chmond Circuit (https://zwiftinsider.com/route/richmond-circuit/)\nSwap ti
+ me: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinside
+ r.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Volcano Circuit / Classique
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2026-12-29\nRo
+ utes:\n- Volcano Circuit (https://zwiftinsider.com/route/volcano-circuit/)
+ \n- Classique (https://zwiftinsider.com/route/classique/)\nSwap time: 00:0
+ 0 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/ro
+ bopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] The Big Ring / Greatest London Flat
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2026-12-30\nRo
+ utes:\n- The Big Ring (https://zwiftinsider.com/route/the-big-ring/)\n- Gr
+ eatest London Flat (https://zwiftinsider.com/route/greatest-london-flat/)
+ \nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zw
+ iftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Two Bridges Loop / The Muckle Yin
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2026-12-31\nRo
+ utes:\n- Two Bridges Loop (https://zwiftinsider.com/route/two-bridges-loop
+ /)\n- The Muckle Yin (https://zwiftinsider.com/route/the-muckle-yin/)\nSwa
+ p time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftin
+ sider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Sand and Sequoias / The Muckle Yin
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2027-01-01\nRo
+ utes:\n- Sand and Sequoias (https://zwiftinsider.com/route/sand-and-sequoi
+ as/)\n- The Muckle Yin (https://zwiftinsider.com/route/the-muckle-yin/)\nS
+ wap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwift
+ insider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Sand and Sequoias / Innsbruckring
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2027-01-02\nRo
+ utes:\n- Sand and Sequoias (https://zwiftinsider.com/route/sand-and-sequoi
+ as/)\n- Innsbruckring (https://zwiftinsider.com/route/innsbruckring/)\nSwa
+ p time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftin
+ sider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Sand and Sequoias / Richmond Circuit
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2027-01-03\nRo
+ utes:\n- Sand and Sequoias (https://zwiftinsider.com/route/sand-and-sequoi
+ as/)\n- Richmond Circuit (https://zwiftinsider.com/route/richmond-circuit/
+ )\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://z
+ wiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Watopia’s Waistband / Tour of Tewit Well
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-04 t
+ o 2027-01-06\nRoutes:\n- Watopia’s Waistband (https://zwiftinsider.com/r
+ oute/watopias-waistband/)\n- Tour of Tewit Well (https://zwiftinsider.com/
+ route/tour-of-tewit-well/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nS
+ chedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Watopia’s Waistband / Knights of the Roundabout
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-07 t
+ o 2027-01-08\nRoutes:\n- Watopia’s Waistband (https://zwiftinsider.com/r
+ oute/watopias-waistband/)\n- Knights of the Roundabout (https://zwiftinsid
+ er.com/route/knights-of-the-roundabout/)\nSwap time: 00:00 Pacific Time / 
+ 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Watopia’s Waistband / Times Square Circuit
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-09 t
+ o 2027-01-10\nRoutes:\n- Watopia’s Waistband (https://zwiftinsider.com/r
+ oute/watopias-waistband/)\n- Times Square Circuit (https://zwiftinsider.co
+ m/route/times-square-circuit/)\nSwap time: 00:00 Pacific Time / 08:00 UTC
+ \n\nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Big Flat 8 / La Boucle
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-11 t
+ o 2027-01-13\nRoutes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-fl
+ at-8/)\n- La Boucle (https://zwiftinsider.com/route/la-boucle/)\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.
+ com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Big Flat 8 / Cobbled Climbs
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-14 t
+ o 2027-01-15\nRoutes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-fl
+ at-8/)\n- Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climbs/)
+ \nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zw
+ iftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Big Flat 8 / Loch Loop
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-16 t
+ o 2027-01-17\nRoutes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-fl
+ at-8/)\n- Loch Loop (https://zwiftinsider.com/route/loch-loop/)\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.
+ com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Tick Tock / Turf N Surf
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-18 t
+ o 2027-01-20\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-to
+ ck/)\n- Turf N Surf (https://zwiftinsider.com/route/turf-n-surf/)\nSwap ti
+ me: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinside
+ r.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Tick Tock / The Fan Flats
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-21 t
+ o 2027-01-22\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-to
+ ck/)\n- The Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\nSwa
+ p time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftin
+ sider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Tick Tock / Crêpe Escape
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-23 t
+ o 2027-01-24\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-to
+ ck/)\n- Crêpe Escape (https://zwiftinsider.com/route/crepe-escape/)\nSwap
+  time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftins
+ ider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Triple Flat Loops / Rooftop Rendezvous
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-25 t
+ o 2027-01-27\nRoutes:\n- Triple Flat Loops (https://zwiftinsider.com/route
+ /triple-flat-loops/)\n- Rooftop Rendezvous (https://zwiftinsider.com/route
+ /rooftop-rendezvous/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedu
+ le source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Triple Flat Loops / Classique Reverse
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-28 t
+ o 2027-01-29\nRoutes:\n- Triple Flat Loops (https://zwiftinsider.com/route
+ /triple-flat-loops/)\n- Classique Reverse (https://zwiftinsider.com/route/
+ classique-reverse/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule
+  source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Yumi 2.9 W/kg] Triple Flat Loops / Country to Coastal
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-yumi@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
+DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-30 t
+ o 2027-01-31\nRoutes:\n- Triple Flat Loops (https://zwiftinsider.com/route
+ /triple-flat-loops/)\n- Country to Coastal (https://zwiftinsider.com/route
+ /country-to-coastal/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedu
+ le source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+END:VCALENDAR

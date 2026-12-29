@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Betty (2.4 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Volcano Flat / Classique Reverse
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nDate: 2026-12-28\nR
+ outes:\n- Volcano Flat (https://zwiftinsider.com/route/volcano-flat/)\n- C
+ lassique Reverse (https://zwiftinsider.com/route/classique-reverse/)\nSwap
+  time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftins
+ ider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Flat Route / Greatest London Flat
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nDate: 2026-12-29\nR
+ outes:\n- Flat Route (https://zwiftinsider.com/route/flat-route/)\n- Great
+ est London Flat (https://zwiftinsider.com/route/greatest-london-flat/)\nSw
+ ap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwifti
+ nsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Sugar Cookie / Richmond Circuit
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nDate: 2026-12-30\nR
+ outes:\n- Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n- R
+ ichmond Circuit (https://zwiftinsider.com/route/richmond-circuit/)\nSwap t
+ ime: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsid
+ er.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Volcano Circuit / Two Village Loop
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nDate: 2026-12-31\nR
+ outes:\n- Volcano Circuit (https://zwiftinsider.com/route/volcano-circuit/
+ )\n- Two Village Loop (https://zwiftinsider.com/route/two-village-loop/)\n
+ Swap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwif
+ tinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] The Big Ring / Two Village Loop
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nDate: 2027-01-01\nR
+ outes:\n- The Big Ring (https://zwiftinsider.com/route/the-big-ring/)\n- T
+ wo Village Loop (https://zwiftinsider.com/route/two-village-loop/)\nSwap t
+ ime: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsid
+ er.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] The Big Ring / Richmond Circuit
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nDate: 2027-01-02\nR
+ outes:\n- The Big Ring (https://zwiftinsider.com/route/the-big-ring/)\n- R
+ ichmond Circuit (https://zwiftinsider.com/route/richmond-circuit/)\nSwap t
+ ime: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsid
+ er.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] The Big Ring / Cobbled Climbs
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nDate: 2027-01-03\nR
+ outes:\n- The Big Ring (https://zwiftinsider.com/route/the-big-ring/)\n- C
+ obbled Climbs (https://zwiftinsider.com/route/cobbled-climbs/)\nSwap time:
+  00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.c
+ om/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Two Bridges Loop / Duchy Estate
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-04 
+ to 2027-01-06\nRoutes:\n- Two Bridges Loop (https://zwiftinsider.com/route
+ /two-bridges-loop/)\n- Duchy Estate (https://zwiftinsider.com/route/duchy-
+ estate/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: ht
+ tps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Two Bridges Loop / Petit Boucle
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-07 
+ to 2027-01-08\nRoutes:\n- Two Bridges Loop (https://zwiftinsider.com/route
+ /two-bridges-loop/)\n- Petit Boucle (https://zwiftinsider.com/route/petit-
+ boucle/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: ht
+ tps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Two Bridges Loop / Makuri 40
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-09 
+ to 2027-01-10\nRoutes:\n- Two Bridges Loop (https://zwiftinsider.com/route
+ /two-bridges-loop/)\n- Makuri 40 (https://zwiftinsider.com/route/makuri-40
+ /)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://
+ zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Sand and Sequoias / Montmartre Mixer
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-11 
+ to 2027-01-13\nRoutes:\n- Sand and Sequoias (https://zwiftinsider.com/rout
+ e/sand-and-sequoias/)\n- Montmartre Mixer (https://zwiftinsider.com/route/
+ montmartre-mixer/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule 
+ source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Sand and Sequoias / Innsbruckring
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-14 
+ to 2027-01-15\nRoutes:\n- Sand and Sequoias (https://zwiftinsider.com/rout
+ e/sand-and-sequoias/)\n- Innsbruckring (https://zwiftinsider.com/route/inn
+ sbruckring/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source
+ : https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Sand and Sequoias / Neon Flats
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-16 
+ to 2027-01-17\nRoutes:\n- Sand and Sequoias (https://zwiftinsider.com/rout
+ e/sand-and-sequoias/)\n- Neon Flats (https://zwiftinsider.com/route/neon-f
+ lats/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: http
+ s://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Watopia’s Waistband / Prospect Park Loop
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-18 
+ to 2027-01-20\nRoutes:\n- Watopia’s Waistband (https://zwiftinsider.com/
+ route/watopias-waistband/)\n- Prospect Park Loop (https://zwiftinsider.com
+ /route/prospect-park-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\n
+ Schedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Watopia’s Waistband / London Flat
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-21 
+ to 2027-01-22\nRoutes:\n- Watopia’s Waistband (https://zwiftinsider.com/
+ route/watopias-waistband/)\n- London Flat (https://zwiftinsider.com/route/
+ london-flat/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sourc
+ e: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Watopia’s Waistband / Croissant
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-23 
+ to 2027-01-24\nRoutes:\n- Watopia’s Waistband (https://zwiftinsider.com/
+ route/watopias-waistband/)\n- Croissant (https://zwiftinsider.com/route/cr
+ oissant/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: h
+ ttps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Big Flat 8 / Castle Crit
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-25 
+ to 2027-01-27\nRoutes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-f
+ lat-8/)\n- Castle Crit (https://zwiftinsider.com/route/castle-crit/)\nSwap
+  time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftins
+ ider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Big Flat 8 / Royal Pump Room 8
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-28 
+ to 2027-01-29\nRoutes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-f
+ lat-8/)\n- Royal Pump Room 8 (https://zwiftinsider.com/route/royal-pump-ro
+ om-8/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: http
+ s://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Betty 2.4 W/kg] Big Flat 8 / Chasing the Sun
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-betty@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Betty
+DESCRIPTION:Zwift RoboPacer: Betty (2.4 W/kg\, Cat D)\nPeriod: 2027-01-30 
+ to 2027-01-31\nRoutes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-f
+ lat-8/)\n- Chasing the Sun (https://zwiftinsider.com/route/chasing-the-sun
+ /)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://
+ zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+END:VCALENDAR

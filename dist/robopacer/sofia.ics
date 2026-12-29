@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Sofia (0.8 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Big Flat 8 / Greater London Flat
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nDate: 2026-12-28\nR
+ outes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)\n- Great
+ er London Flat (https://zwiftinsider.com/route/greater-london-flat/)\nSwap
+  time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftins
+ ider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Tick Tock / The Fan Flats
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nDate: 2026-12-29\nR
+ outes:\n- Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n- The Fan
+  Flats (https://zwiftinsider.com/route/the-fan-flats/)\nSwap time: 00:00 P
+ acific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/robop
+ acer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Triple Flat Loops / London Flat
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nDate: 2026-12-30\nR
+ outes:\n- Triple Flat Loops (https://zwiftinsider.com/route/triple-flat-lo
+ ops/)\n- London Flat (https://zwiftinsider.com/route/london-flat/)\nSwap t
+ ime: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsid
+ er.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Beach Island Loop / Castle Crit
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nDate: 2026-12-31\nR
+ outes:\n- Beach Island Loop (https://zwiftinsider.com/route/beach-island-l
+ oop/)\n- Castle Crit (https://zwiftinsider.com/route/castle-crit/)\nSwap t
+ ime: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsid
+ er.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/beach-island-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Watts of the Wild / Castle Crit
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nDate: 2027-01-01\nR
+ outes:\n- Watts of the Wild (https://zwiftinsider.com/route/watts-of-the-w
+ ild/)\n- Castle Crit (https://zwiftinsider.com/route/castle-crit/)\nSwap t
+ ime: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsid
+ er.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Watts of the Wild / The Fan Flats
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nDate: 2027-01-02\nR
+ outes:\n- Watts of the Wild (https://zwiftinsider.com/route/watts-of-the-w
+ ild/)\n- The Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\nSw
+ ap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwifti
+ nsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Watts of the Wild / Innsbruckring
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nDate: 2027-01-03\nR
+ outes:\n- Watts of the Wild (https://zwiftinsider.com/route/watts-of-the-w
+ ild/)\n- Innsbruckring (https://zwiftinsider.com/route/innsbruckring/)\nSw
+ ap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwifti
+ nsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Tempus Fugit / Classique Reverse
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-04 
+ to 2027-01-06\nRoutes:\n- Tempus Fugit (https://zwiftinsider.com/route/tem
+ pus-fugit/)\n- Classique Reverse (https://zwiftinsider.com/route/classique
+ -reverse/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: 
+ https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Tempus Fugit / Champs-Élysées
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-07 
+ to 2027-01-08\nRoutes:\n- Tempus Fugit (https://zwiftinsider.com/route/tem
+ pus-fugit/)\n- Champs-Élysées (https://zwiftinsider.com/route/champs-ely
+ sees/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: http
+ s://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Tempus Fugit / Toefield Tornado
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-09 
+ to 2027-01-10\nRoutes:\n- Tempus Fugit (https://zwiftinsider.com/route/tem
+ pus-fugit/)\n- Toefield Tornado (https://zwiftinsider.com/route/toefield-t
+ ornado/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: ht
+ tps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Waisted 8 / Three Musketeers
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-11 
+ to 2027-01-13\nRoutes:\n- Waisted 8 (https://zwiftinsider.com/route/waiste
+ d-8/)\n- Three Musketeers (https://zwiftinsider.com/route/three-musketeers
+ /)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://
+ zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/waisted-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Waisted 8 / Richmond Circuit
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-14 
+ to 2027-01-15\nRoutes:\n- Waisted 8 (https://zwiftinsider.com/route/waiste
+ d-8/)\n- Richmond Circuit (https://zwiftinsider.com/route/richmond-circuit
+ /)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://
+ zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/waisted-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Waisted 8 / Neokyo All-Nighter
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-16 
+ to 2027-01-17\nRoutes:\n- Waisted 8 (https://zwiftinsider.com/route/waiste
+ d-8/)\n- Neokyo All-Nighter (https://zwiftinsider.com/route/neokyo-all-nig
+ hter/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: http
+ s://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/waisted-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Ocean Lava Cliffside Loop / Flatland Loop
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-18 
+ to 2027-01-20\nRoutes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider.
+ com/route/ocean-lava-cliffside-loop/)\n- Flatland Loop (https://zwiftinsid
+ er.com/route/flatland-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n
+ \nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Ocean Lava Cliffside Loop / Cobbled Climbs
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-21 
+ to 2027-01-22\nRoutes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider.
+ com/route/ocean-lava-cliffside-loop/)\n- Cobbled Climbs (https://zwiftinsi
+ der.com/route/cobbled-climbs/)\nSwap time: 00:00 Pacific Time / 08:00 UTC
+ \n\nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Ocean Lava Cliffside Loop / R.G.V
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-23 
+ to 2027-01-24\nRoutes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider.
+ com/route/ocean-lava-cliffside-loop/)\n- R.G.V (https://zwiftinsider.com/r
+ oute/rgv/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: 
+ https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Volcano Flat / BRAEk-fast Crits and Grits
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-25 
+ to 2027-01-27\nRoutes:\n- Volcano Flat (https://zwiftinsider.com/route/vol
+ cano-flat/)\n- BRAEk-fast Crits and Grits (https://zwiftinsider.com/route/
+ braek-fast-crits-and-grits/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n
+ \nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Volcano Flat / Duchy Estate
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-28 
+ to 2027-01-29\nRoutes:\n- Volcano Flat (https://zwiftinsider.com/route/vol
+ cano-flat/)\n- Duchy Estate (https://zwiftinsider.com/route/duchy-estate/)
+ \nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zw
+ iftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Sofia 0.8 W/kg] Volcano Flat / Fine and Sandy
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-sofia@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Sofia
+DESCRIPTION:Zwift RoboPacer: Sofia (0.8 W/kg\, Cat D)\nPeriod: 2027-01-30 
+ to 2027-01-31\nRoutes:\n- Volcano Flat (https://zwiftinsider.com/route/vol
+ cano-flat/)\n- Fine and Sandy (https://zwiftinsider.com/route/fine-and-san
+ dy/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https:
+ //zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+END:VCALENDAR

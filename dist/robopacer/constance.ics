@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Constance (4.2 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Two Bridges Loop / The Fan Flats
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2026-12-2
+ 8\nRoutes:\n- Two Bridges Loop (https://zwiftinsider.com/route/two-bridges
+ -loop/)\n- The Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\n
+ Swap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwif
+ tinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Sand and Sequoias / Classique
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2026-12-2
+ 9\nRoutes:\n- Sand and Sequoias (https://zwiftinsider.com/route/sand-and-s
+ equoias/)\n- Classique (https://zwiftinsider.com/route/classique/)\nSwap t
+ ime: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsid
+ er.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Watopia’s Waistband / London Calling
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2026-12-3
+ 0\nRoutes:\n- Watopia’s Waistband (https://zwiftinsider.com/route/watopi
+ as-waistband/)\n- London Calling (https://zwiftinsider.com/route/london-ca
+ lling/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: htt
+ ps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Big Flat 8 / Three Village Loop
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2026-12-3
+ 1\nRoutes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)\n- T
+ hree Village Loop (https://zwiftinsider.com/route/three-village-loop/)\nSw
+ ap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwifti
+ nsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Tick Tock / Three Village Loop
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2027-01-0
+ 1\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n- Thr
+ ee Village Loop (https://zwiftinsider.com/route/three-village-loop/)\nSwap
+  time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftins
+ ider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Tick Tock / The Fan Flats
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2027-01-0
+ 2\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n- The
+  Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\nSwap time: 00:
+ 00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/r
+ obopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Tick Tock / Innsbruckring
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2027-01-0
+ 3\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n- Inn
+ sbruckring (https://zwiftinsider.com/route/innsbruckring/)\nSwap time: 00:
+ 00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/r
+ obopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Triple Flat Loops / Royal Pump Room 8
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -04 to 2027-01-06\nRoutes:\n- Triple Flat Loops (https://zwiftinsider.com/
+ route/triple-flat-loops/)\n- Royal Pump Room 8 (https://zwiftinsider.com/r
+ oute/royal-pump-room-8/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSch
+ edule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Triple Flat Loops / Gentil 8
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -07 to 2027-01-08\nRoutes:\n- Triple Flat Loops (https://zwiftinsider.com/
+ route/triple-flat-loops/)\n- Gentil 8 (https://zwiftinsider.com/route/gent
+ il-8/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: http
+ s://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Triple Flat Loops / Mech Isle Loop
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -09 to 2027-01-10\nRoutes:\n- Triple Flat Loops (https://zwiftinsider.com/
+ route/triple-flat-loops/)\n- Mech Isle Loop (https://zwiftinsider.com/rout
+ e/mech-isle-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule 
+ source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Beach Island Loop / Lutece Express
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -11 to 2027-01-13\nRoutes:\n- Beach Island Loop (https://zwiftinsider.com/
+ route/beach-island-loop/)\n- Lutece Express (https://zwiftinsider.com/rout
+ e/lutece-express/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule 
+ source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/beach-island-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Beach Island Loop / Richmond Circuit
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -14 to 2027-01-15\nRoutes:\n- Beach Island Loop (https://zwiftinsider.com/
+ route/beach-island-loop/)\n- Richmond Circuit (https://zwiftinsider.com/ro
+ ute/richmond-circuit/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSched
+ ule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/beach-island-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Beach Island Loop / Turf N Surf
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -16 to 2027-01-17\nRoutes:\n- Beach Island Loop (https://zwiftinsider.com/
+ route/beach-island-loop/)\n- Turf N Surf (https://zwiftinsider.com/route/t
+ urf-n-surf/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source
+ : https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/beach-island-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Watts of the Wild / Railways and Rooftops
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -18 to 2027-01-20\nRoutes:\n- Watts of the Wild (https://zwiftinsider.com/
+ route/watts-of-the-wild/)\n- Railways and Rooftops (https://zwiftinsider.c
+ om/route/railways-and-rooftops/)\nSwap time: 00:00 Pacific Time / 08:00 UT
+ C\n\nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Watts of the Wild / Cobbled Climbs
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -21 to 2027-01-22\nRoutes:\n- Watts of the Wild (https://zwiftinsider.com/
+ route/watts-of-the-wild/)\n- Cobbled Climbs (https://zwiftinsider.com/rout
+ e/cobbled-climbs/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule 
+ source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Watts of the Wild / Champs-Élysées
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -23 to 2027-01-24\nRoutes:\n- Watts of the Wild (https://zwiftinsider.com/
+ route/watts-of-the-wild/)\n- Champs-Élysées (https://zwiftinsider.com/ro
+ ute/champs-elysees/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedul
+ e source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Tempus Fugit / Neon Flats
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -25 to 2027-01-27\nRoutes:\n- Tempus Fugit (https://zwiftinsider.com/route
+ /tempus-fugit/)\n- Neon Flats (https://zwiftinsider.com/route/neon-flats/)
+ \nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zw
+ iftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Tempus Fugit / London Flat
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -28 to 2027-01-29\nRoutes:\n- Tempus Fugit (https://zwiftinsider.com/route
+ /tempus-fugit/)\n- London Flat (https://zwiftinsider.com/route/london-flat
+ /)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://
+ zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Constance 4.2 W/kg] Tempus Fugit / Wandering Flats
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-constance@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Constance
+DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
+ -30 to 2027-01-31\nRoutes:\n- Tempus Fugit (https://zwiftinsider.com/route
+ /tempus-fugit/)\n- Wandering Flats (https://zwiftinsider.com/route/wanderi
+ ng-flats/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: 
+ https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+END:VCALENDAR

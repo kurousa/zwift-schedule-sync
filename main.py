@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
-"""CLI Entrypoint for Zwift Climb Portal Schedule Sync."""
+"""CLI Entrypoint for Zwift Climb Portal & RoboPacer Schedule Sync."""
 
 import argparse
 import logging
-import os
 import sys
 from pathlib import Path
 
 from src.config import Config
+from src.models import build_consolidated_robopacer_events
 from src.scraper import ScheduleScraper
-from src.ical_builder import generate_icalendar
+from src.robopacer_scraper import RoboPacerScraper
+from src.ical_builder import (
+    generate_icalendar,
+    generate_robopacer_icalendar,
+    generate_robopacer_per_pacer_icalendars,
+)
 from src.gcal_client import GoogleCalendarSync
 
 
@@ -24,29 +29,45 @@ def setup_logging(verbose: bool = False):
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Scrape Zwift Climb Portal schedule from ZwiftInsider and sync to Google Calendar / iCalendar (.ics)."
+        description="Scrape Zwift Climb Portal or RoboPacer schedules from ZwiftInsider and sync to Google Calendar / iCalendar (.ics)."
+    )
+    parser.add_argument(
+        "--target",
+        choices=["climb-portal", "robopacer"],
+        default="climb-portal",
+        help="Schedule target to scrape (default: climb-portal)"
     )
     parser.add_argument(
         "-o", "--output",
-        default="dist/zwift_climb_portal.ics",
-        help="Path to output iCalendar (.ics) file (default: dist/zwift_climb_portal.ics)"
+        default=None,
+        help="Path to output iCalendar (.ics) file (default: target-specific path in dist/)"
     )
     parser.add_argument(
         "-m", "--mode",
         choices=["individual", "consolidated"],
-        default="individual",
-        help="Calendar event mode: 'individual' (3 events/day) or 'consolidated' (1 summary event/day)"
+        default=None,
+        help="Calendar event mode: 'individual' or 'consolidated' (default: 'individual' for climb-portal, 'consolidated' for robopacer)"
     )
     parser.add_argument(
         "-n", "--months-ahead",
         type=int,
         default=1,
-        help="Number of future months to scrape ahead (0 = current month only, 1 = current + next, default: 1)"
+        help="Number of future months to scrape ahead for climb-portal (0 = current month only, 1 = current + next, default: 1)"
     )
     parser.add_argument(
         "--calendar-name",
-        default="Zwift Climb Portal",
-        help="Calendar title used in the iCalendar feed (default: 'Zwift Climb Portal')"
+        default=None,
+        help="Calendar title used in the iCalendar feed (default: 'Zwift Climb Portal' or 'Zwift RoboPacer')"
+    )
+    parser.add_argument(
+        "--per-pacer-dir",
+        default=None,
+        help="Output directory for per-RoboPacer .ics files (robopacer target only, e.g. dist/robopacer)"
+    )
+    parser.add_argument(
+        "--pacers",
+        default=None,
+        help="Comma-separated RoboPacer names to include (robopacer target only, e.g. Coco,Yumi,Maria)"
     )
 
     # Google Calendar API Options
@@ -81,6 +102,30 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def _sync_to_google_calendar(args, config, events, logger):
+    calendar_id = args.calendar_id or config.google_calendar_id
+    service_account_file = args.service_account or config.google_service_account_file
+    oauth_secret_file = args.oauth_secret or config.google_client_secret_file
+
+    if not calendar_id:
+        logger.error("--calendar-id (or GOOGLE_CALENDAR_ID env var) is required for --sync-gcal.")
+        sys.exit(1)
+
+    if service_account_file:
+        logger.info(f"Authenticating with Service Account: {service_account_file}")
+        gcal_client = GoogleCalendarSync.from_service_account(service_account_file)
+    elif oauth_secret_file:
+        logger.info(f"Authenticating with OAuth secret: {oauth_secret_file}")
+        gcal_client = GoogleCalendarSync.from_oauth(oauth_secret_file)
+    else:
+        logger.error("Either --service-account or --oauth-secret is required for Google Calendar sync.")
+        sys.exit(1)
+
+    logger.info(f"Syncing {len(events)} events to Google Calendar '{calendar_id}' (dry_run={args.dry_run})...")
+    stats = gcal_client.sync_events(calendar_id, events, dry_run=args.dry_run)
+    logger.info(f"Sync completed: Created={stats['created']}, Updated={stats['updated']}, Skipped={stats['skipped']}")
+
+
 def main():
     args = parse_args()
     setup_logging(args.verbose)
@@ -88,6 +133,71 @@ def main():
 
     config = Config.from_env()
 
+    if args.target == "robopacer":
+        output_path = args.output or "dist/zwift_robopacer.ics"
+        mode = args.mode or "consolidated"
+        calendar_name = args.calendar_name or "Zwift RoboPacer"
+
+        logger.info("Starting Zwift RoboPacer scraper...")
+        scraper = RoboPacerScraper()
+        try:
+            events = scraper.fetch_schedule()
+        except Exception as e:
+            logger.error(f"Failed to fetch RoboPacer schedule from ZwiftInsider: {e}", exc_info=args.verbose)
+            sys.exit(1)
+
+        if args.pacers:
+            wanted = {p.strip().lower() for p in args.pacers.split(",") if p.strip()}
+            events = [
+                ev for ev in events
+                if ev.pacer_name.lower() in wanted or ev.pacer_slug in wanted
+            ]
+            logger.info(f"Filtered to pacers {sorted(wanted)}: {len(events)} events remain")
+
+        if not events:
+            logger.warning("No RoboPacer events were extracted from the schedule.")
+            sys.exit(0)
+
+        logger.info(
+            f"Total RoboPacer events extracted: {len(events)} "
+            f"(Dates: {events[0].start_date} to {events[-1].end_date})"
+        )
+
+        # 1. Generate main iCalendar (.ics)
+        if output_path:
+            out_dir = Path(output_path).parent
+            out_dir.mkdir(parents=True, exist_ok=True)
+            ical_bytes = generate_robopacer_icalendar(events, mode=mode, calendar_name=calendar_name)
+            with open(output_path, "wb") as f:
+                f.write(ical_bytes)
+            logger.info(f"Successfully generated iCalendar file: {output_path} ({len(ical_bytes):,} bytes)")
+
+        # 2. Generate per-pacer iCalendar (.ics) files (Optional)
+        if args.per_pacer_dir:
+            per_pacer_dir = Path(args.per_pacer_dir)
+            per_pacer_dir.mkdir(parents=True, exist_ok=True)
+            per_pacer_icals = generate_robopacer_per_pacer_icalendars(events)
+            for slug, ical_bytes in per_pacer_icals.items():
+                pacer_path = per_pacer_dir / f"{slug}.ics"
+                with open(pacer_path, "wb") as f:
+                    f.write(ical_bytes)
+            logger.info(
+                f"Successfully generated {len(per_pacer_icals)} per-pacer iCalendar files in: {per_pacer_dir}"
+            )
+
+        # 3. Google Calendar API Direct Sync (Optional)
+        if args.sync_gcal:
+            sync_events = (
+                build_consolidated_robopacer_events(events)
+                if mode == "consolidated"
+                else events
+            )
+            _sync_to_google_calendar(args, config, sync_events, logger)
+
+        logger.info("Done!")
+        return
+
+    # Default target: climb-portal
     output_path = args.output or config.output_ics_path
     mode = args.mode or config.event_mode
     months_ahead = args.months_ahead if args.months_ahead is not None else config.months_ahead
@@ -120,29 +230,8 @@ def main():
         logger.info(f"Successfully generated iCalendar file: {output_path} ({len(ical_bytes):,} bytes)")
 
     # 2. Google Calendar API Direct Sync (Optional)
-    calendar_id = args.calendar_id or config.google_calendar_id
-    service_account_file = args.service_account or config.google_service_account_file
-    oauth_secret_file = args.oauth_secret or config.google_client_secret_file
-
     if args.sync_gcal:
-        if not calendar_id:
-            logger.error("--calendar-id (or GOOGLE_CALENDAR_ID env var) is required for --sync-gcal.")
-            sys.exit(1)
-
-        gcal_client = None
-        if service_account_file:
-            logger.info(f"Authenticating with Service Account: {service_account_file}")
-            gcal_client = GoogleCalendarSync.from_service_account(service_account_file)
-        elif oauth_secret_file:
-            logger.info(f"Authenticating with OAuth secret: {oauth_secret_file}")
-            gcal_client = GoogleCalendarSync.from_oauth(oauth_secret_file)
-        else:
-            logger.error("Either --service-account or --oauth-secret is required for Google Calendar sync.")
-            sys.exit(1)
-
-        logger.info(f"Syncing {len(events)} events to Google Calendar '{calendar_id}' (dry_run={args.dry_run})...")
-        stats = gcal_client.sync_events(calendar_id, events, dry_run=args.dry_run)
-        logger.info(f"Sync completed: Created={stats['created']}, Updated={stats['updated']}, Skipped={stats['skipped']}")
+        _sync_to_google_calendar(args, config, events, logger)
 
     logger.info("Done!")
 

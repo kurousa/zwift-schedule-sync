@@ -2,7 +2,7 @@
 
 import logging
 from datetime import timedelta
-from typing import List, Optional
+from typing import Sequence
 
 logger = logging.getLogger(__name__)
 
@@ -67,14 +67,18 @@ class GoogleCalendarSync:
         service = build("calendar", "v3", credentials=creds)
         return cls(service)
 
-    def sync_events(self, calendar_id: str, events: List[ClimbEvent], dry_run: bool = False) -> dict:
+    def sync_events(self, calendar_id: str, events: Sequence, dry_run: bool = False) -> dict:
         """
-        Syncs a list of ClimbEvents to the target Google Calendar.
-        Prevents duplicates by searching via private extended properties or iCalUID.
+        Syncs a sequence of calendar events (ClimbEvent, RoboPacerEvent, or
+        RoboPacerConsolidatedEvent) to the target Google Calendar.
+        Prevents duplicates by searching via private extended properties.
         """
         stats = {"created": 0, "updated": 0, "skipped": 0}
 
         for ev in events:
+            start_date = getattr(ev, "start_date", ev.date)
+            end_date = getattr(ev, "end_date", start_date)
+
             # Check if event already exists using private extendedProperties
             query_res = self.service.events().list(
                 calendarId=calendar_id,
@@ -88,10 +92,10 @@ class GoogleCalendarSync:
                 "summary": ev.event_title,
                 "description": ev.event_description,
                 "start": {
-                    "date": ev.date.strftime("%Y-%m-%d"),
+                    "date": start_date.strftime("%Y-%m-%d"),
                 },
                 "end": {
-                    "date": (ev.date + timedelta(days=1)).strftime("%Y-%m-%d"),
+                    "date": (end_date + timedelta(days=1)).strftime("%Y-%m-%d"),
                 },
                 "extendedProperties": {
                     "private": {
@@ -104,9 +108,13 @@ class GoogleCalendarSync:
             if existing_items:
                 existing_event = existing_items[0]
                 event_id = existing_event["id"]
+                existing_start = existing_event.get("start", {}).get("date")
+                existing_end = existing_event.get("end", {}).get("date")
                 # Compare fields to check if update is needed
                 if (existing_event.get("summary") == event_body["summary"] and
-                    existing_event.get("description") == event_body["description"]):
+                    existing_event.get("description") == event_body["description"] and
+                    existing_start == event_body["start"]["date"] and
+                    existing_end == event_body["end"]["date"]):
                     logger.debug(f"Skipped (unchanged): {ev.event_title}")
                     stats["skipped"] += 1
                 else:

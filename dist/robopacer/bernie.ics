@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Bernie (1.6 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Watts of the Wild / London Calling
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nDate: 2026-12-28\n
+ Routes:\n- Watts of the Wild (https://zwiftinsider.com/route/watts-of-the-
+ wild/)\n- London Calling (https://zwiftinsider.com/route/london-calling/)
+ \nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zw
+ iftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Tempus Fugit / London Flat
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nDate: 2026-12-29\n
+ Routes:\n- Tempus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n- 
+ London Flat (https://zwiftinsider.com/route/london-flat/)\nSwap time: 00:0
+ 0 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/ro
+ bopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Waisted 8 / Classique Reverse
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nDate: 2026-12-30\n
+ Routes:\n- Waisted 8 (https://zwiftinsider.com/route/waisted-8/)\n- Classi
+ que Reverse (https://zwiftinsider.com/route/classique-reverse/)\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.
+ com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/waisted-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Ocean Lava Cliffside Loop / Turf N Surf
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nDate: 2026-12-31\n
+ Routes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider.com/route/ocean
+ -lava-cliffside-loop/)\n- Turf N Surf (https://zwiftinsider.com/route/turf
+ -n-surf/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: h
+ ttps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Volcano Flat / Turf N Surf
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nDate: 2027-01-01\n
+ Routes:\n- Volcano Flat (https://zwiftinsider.com/route/volcano-flat/)\n- 
+ Turf N Surf (https://zwiftinsider.com/route/turf-n-surf/)\nSwap time: 00:0
+ 0 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/ro
+ bopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Volcano Flat / Richmond Circuit
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nDate: 2027-01-02\n
+ Routes:\n- Volcano Flat (https://zwiftinsider.com/route/volcano-flat/)\n- 
+ Richmond Circuit (https://zwiftinsider.com/route/richmond-circuit/)\nSwap 
+ time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsi
+ der.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Volcano Flat / Innsbruckring
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nDate: 2027-01-03\n
+ Routes:\n- Volcano Flat (https://zwiftinsider.com/route/volcano-flat/)\n- 
+ Innsbruckring (https://zwiftinsider.com/route/innsbruckring/)\nSwap time: 
+ 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.co
+ m/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Flat Route / Classique
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-04
+  to 2027-01-06\nRoutes:\n- Flat Route (https://zwiftinsider.com/route/flat
+ -route/)\n- Classique (https://zwiftinsider.com/route/classique/)\nSwap ti
+ me: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinside
+ r.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Flat Route / Loop de loop de loop
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-07
+  to 2027-01-08\nRoutes:\n- Flat Route (https://zwiftinsider.com/route/flat
+ -route/)\n- Loop de loop de loop (https://zwiftinsider.com/route/loop-de-l
+ oop-de-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sourc
+ e: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Flat Route / Sprinter’s Playground
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-09
+  to 2027-01-10\nRoutes:\n- Flat Route (https://zwiftinsider.com/route/flat
+ -route/)\n- Sprinter’s Playground (https://zwiftinsider.com/route/sprint
+ ers-playground/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule so
+ urce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Sugar Cookie / Gentil 8
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-11
+  to 2027-01-13\nRoutes:\n- Sugar Cookie (https://zwiftinsider.com/route/su
+ gar-cookie/)\n- Gentil 8 (https://zwiftinsider.com/route/gentil-8/)\nSwap 
+ time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsi
+ der.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Sugar Cookie / Cobbled Climbs
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-14
+  to 2027-01-15\nRoutes:\n- Sugar Cookie (https://zwiftinsider.com/route/su
+ gar-cookie/)\n- Cobbled Climbs (https://zwiftinsider.com/route/cobbled-cli
+ mbs/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https
+ ://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Sugar Cookie / Castle Crit
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-16
+  to 2027-01-17\nRoutes:\n- Sugar Cookie (https://zwiftinsider.com/route/su
+ gar-cookie/)\n- Castle Crit (https://zwiftinsider.com/route/castle-crit/)
+ \nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zw
+ iftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Volcano Circuit / Tropic Rush
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-18
+  to 2027-01-20\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route
+ /volcano-circuit/)\n- Tropic Rush (https://zwiftinsider.com/route/tropic-r
+ ush/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https
+ ://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Volcano Circuit / The Fan Flats
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-21
+  to 2027-01-22\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route
+ /volcano-circuit/)\n- The Fan Flats (https://zwiftinsider.com/route/the-fa
+ n-flats/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: h
+ ttps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] Volcano Circuit / La Boucle
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-23
+  to 2027-01-24\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route
+ /volcano-circuit/)\n- La Boucle (https://zwiftinsider.com/route/la-boucle/
+ )\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://z
+ wiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] The Big Ring / The Muckle Yin
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-25
+  to 2027-01-27\nRoutes:\n- The Big Ring (https://zwiftinsider.com/route/th
+ e-big-ring/)\n- The Muckle Yin (https://zwiftinsider.com/route/the-muckle-
+ yin/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https
+ ://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] The Big Ring / Greater London Flat
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-28
+  to 2027-01-29\nRoutes:\n- The Big Ring (https://zwiftinsider.com/route/th
+ e-big-ring/)\n- Greater London Flat (https://zwiftinsider.com/route/greate
+ r-london-flat/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sou
+ rce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bernie 1.6 W/kg] The Big Ring / Three Village Loop
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-bernie@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Bernie
+DESCRIPTION:Zwift RoboPacer: Bernie (1.6 W/kg\, Cat D)\nPeriod: 2027-01-30
+  to 2027-01-31\nRoutes:\n- The Big Ring (https://zwiftinsider.com/route/th
+ e-big-ring/)\n- Three Village Loop (https://zwiftinsider.com/route/three-v
+ illage-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sourc
+ e: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+END:VCALENDAR

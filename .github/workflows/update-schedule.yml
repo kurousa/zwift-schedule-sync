@@ -1,4 +1,4 @@
-name: Update Zwift Climb Portal Schedule
+name: Update Zwift Schedules
 
 on:
   schedule:
@@ -34,8 +34,9 @@ jobs:
         run: |
           python main.py --months-ahead 1 -o dist/zwift_climb_portal.ics
           python main.py --months-ahead 1 -m consolidated -o dist/zwift_climb_portal_consolidated.ics
+          python main.py --target robopacer -m consolidated -o dist/zwift_robopacer.ics --per-pacer-dir dist/robopacer
 
-      - name: Sync to Google Calendar API (Optional)
+      - name: Sync Climb Portal to Google Calendar API (Optional)
         if: env.GOOGLE_SERVICE_ACCOUNT_KEY != '' && env.GOOGLE_CALENDAR_ID != ''
         env:
           GOOGLE_SERVICE_ACCOUNT_KEY: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_KEY }}
@@ -45,13 +46,28 @@ jobs:
           python main.py --sync-gcal --calendar-id "$GOOGLE_CALENDAR_ID" --service-account service_account.json
           rm -f service_account.json
 
+      - name: Sync RoboPacer to Google Calendar API (Optional)
+        if: env.GOOGLE_SERVICE_ACCOUNT_KEY != '' && env.GOOGLE_ROBOPACER_CALENDAR_ID != ''
+        env:
+          GOOGLE_SERVICE_ACCOUNT_KEY: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_KEY }}
+          GOOGLE_ROBOPACER_CALENDAR_ID: ${{ secrets.GOOGLE_ROBOPACER_CALENDAR_ID }}
+          GOOGLE_ROBOPACER_PACERS: ${{ secrets.GOOGLE_ROBOPACER_PACERS }}
+        run: |
+          echo "$GOOGLE_SERVICE_ACCOUNT_KEY" > service_account.json
+          if [ -n "$GOOGLE_ROBOPACER_PACERS" ]; then
+            python main.py --target robopacer --pacers "$GOOGLE_ROBOPACER_PACERS" -m individual --sync-gcal --calendar-id "$GOOGLE_ROBOPACER_CALENDAR_ID" --service-account service_account.json
+          else
+            python main.py --target robopacer -m consolidated --sync-gcal --calendar-id "$GOOGLE_ROBOPACER_CALENDAR_ID" --service-account service_account.json
+          fi
+          rm -f service_account.json
+
       - name: Commit and Push generated .ics files
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add dist/*.ics
+          git add dist/
           if git status --porcelain | grep -q "dist/"; then
-            git commit -m "Auto-update Zwift Climb Portal calendar [skip ci]"
+            git commit -m "Auto-update Zwift schedules [skip ci]"
             git push
           else
             echo "No schedule changes to commit."

@@ -1,0 +1,856 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20261228-20261228@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2026-12-28\nSwap time: 00:00 Pacifi
+ c Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Big Flat 8 (https
+ ://zwiftinsider.com/route/big-flat-8/)\n  - Greater London Flat (https://z
+ wiftinsider.com/route/greater-london-flat/)\n\n• Taylor (1.0 W/kg\, Cat 
+ D):\n  - Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n  - London
+  Flat (https://zwiftinsider.com/route/london-flat/)\n\n• Cruz (1.2 W/kg
+ \, Cat D):\n  - Triple Flat Loops (https://zwiftinsider.com/route/triple-f
+ lat-loops/)\n  - Richmond Circuit (https://zwiftinsider.com/route/richmond
+ -circuit/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Beach Island Loop (https:
+ //zwiftinsider.com/route/beach-island-loop/)\n  - Classique (https://zwift
+ insider.com/route/classique/)\n\n• Bernie (1.6 W/kg\, Cat D):\n  - Watts
+  of the Wild (https://zwiftinsider.com/route/watts-of-the-wild/)\n  - Lond
+ on Calling (https://zwiftinsider.com/route/london-calling/)\n\n• Miguel 
+ (1.8 W/kg\, Cat D):\n  - Tempus Fugit (https://zwiftinsider.com/route/temp
+ us-fugit/)\n  - The Fan Flats (https://zwiftinsider.com/route/the-fan-flat
+ s/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Waisted 8 (https://zwiftinsider.c
+ om/route/waisted-8/)\n  - Greatest London Flat (https://zwiftinsider.com/r
+ oute/greatest-london-flat/)\n\n• Maria (2.2 W/kg\, Cat D):\n  - Ocean La
+ va Cliffside Loop (https://zwiftinsider.com/route/ocean-lava-cliffside-loo
+ p/)\n  - Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climbs/)\n
+ \n• Betty (2.4 W/kg\, Cat D):\n  - Volcano Flat (https://zwiftinsider.co
+ m/route/volcano-flat/)\n  - Classique Reverse (https://zwiftinsider.com/ro
+ ute/classique-reverse/)\n\n• Coco (2.6 W/kg\, Cat C):\n  - Flat Route (h
+ ttps://zwiftinsider.com/route/flat-route/)\n  - Greater London Flat (https
+ ://zwiftinsider.com/route/greater-london-flat/)\n\n• Yumi (2.9 W/kg\, Ca
+ t C):\n  - Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n  
+ - Richmond Circuit (https://zwiftinsider.com/route/richmond-circuit/)\n\n
+ • Jacques (3.2 W/kg\, Cat B):\n  - Volcano Circuit (https://zwiftinsider
+ .com/route/volcano-circuit/)\n  - Classique Reverse (https://zwiftinsider.
+ com/route/classique-reverse/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - The Bi
+ g Ring (https://zwiftinsider.com/route/the-big-ring/)\n  - Classique (http
+ s://zwiftinsider.com/route/classique/)\n\n• Constance (4.2 W/kg\, Cat A)
+ :\n  - Two Bridges Loop (https://zwiftinsider.com/route/two-bridges-loop/)
+ \n  - The Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\n\nSch
+ edule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20261229-20261229@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2026-12-29\nSwap time: 00:00 Pacifi
+ c Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Tick Tock (https:
+ //zwiftinsider.com/route/tick-tock/)\n  - The Fan Flats (https://zwiftinsi
+ der.com/route/the-fan-flats/)\n\n• Taylor (1.0 W/kg\, Cat D):\n  - Tripl
+ e Flat Loops (https://zwiftinsider.com/route/triple-flat-loops/)\n  - Grea
+ ter London Flat (https://zwiftinsider.com/route/greater-london-flat/)\n\n
+ • Cruz (1.2 W/kg\, Cat D):\n  - Beach Island Loop (https://zwiftinsider.
+ com/route/beach-island-loop/)\n  - Classique Reverse (https://zwiftinsider
+ .com/route/classique-reverse/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Watts
+  of the Wild (https://zwiftinsider.com/route/watts-of-the-wild/)\n  - Cobb
+ led Climbs (https://zwiftinsider.com/route/cobbled-climbs/)\n\n• Bernie 
+ (1.6 W/kg\, Cat D):\n  - Tempus Fugit (https://zwiftinsider.com/route/temp
+ us-fugit/)\n  - London Flat (https://zwiftinsider.com/route/london-flat/)
+ \n\n• Miguel (1.8 W/kg\, Cat D):\n  - Waisted 8 (https://zwiftinsider.co
+ m/route/waisted-8/)\n  - London Calling (https://zwiftinsider.com/route/lo
+ ndon-calling/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Ocean Lava Cliffside L
+ oop (https://zwiftinsider.com/route/ocean-lava-cliffside-loop/)\n  - Great
+ er London Flat (https://zwiftinsider.com/route/greater-london-flat/)\n\n
+ • Maria (2.2 W/kg\, Cat D):\n  - Volcano Flat (https://zwiftinsider.com/
+ route/volcano-flat/)\n  - Richmond Circuit (https://zwiftinsider.com/route
+ /richmond-circuit/)\n\n• Betty (2.4 W/kg\, Cat D):\n  - Flat Route (http
+ s://zwiftinsider.com/route/flat-route/)\n  - Greatest London Flat (https:/
+ /zwiftinsider.com/route/greatest-london-flat/)\n\n• Coco (2.6 W/kg\, Cat
+  C):\n  - Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n  -
+  Classique Reverse (https://zwiftinsider.com/route/classique-reverse/)\n\n
+ • Yumi (2.9 W/kg\, Cat C):\n  - Volcano Circuit (https://zwiftinsider.co
+ m/route/volcano-circuit/)\n  - Classique (https://zwiftinsider.com/route/c
+ lassique/)\n\n• Jacques (3.2 W/kg\, Cat B):\n  - The Big Ring (https://z
+ wiftinsider.com/route/the-big-ring/)\n  - Cobbled Climbs (https://zwiftins
+ ider.com/route/cobbled-climbs/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Two 
+ Bridges Loop (https://zwiftinsider.com/route/two-bridges-loop/)\n  - The F
+ an Flats (https://zwiftinsider.com/route/the-fan-flats/)\n\n• Constance 
+ (4.2 W/kg\, Cat A):\n  - Sand and Sequoias (https://zwiftinsider.com/route
+ /sand-and-sequoias/)\n  - Classique (https://zwiftinsider.com/route/classi
+ que/)\n\nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20261230-20261230@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2026-12-30\nSwap time: 00:00 Pacifi
+ c Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Triple Flat Loops
+  (https://zwiftinsider.com/route/triple-flat-loops/)\n  - London Flat (htt
+ ps://zwiftinsider.com/route/london-flat/)\n\n• Taylor (1.0 W/kg\, Cat D)
+ :\n  - Beach Island Loop (https://zwiftinsider.com/route/beach-island-loop
+ /)\n  - Richmond Circuit (https://zwiftinsider.com/route/richmond-circuit/
+ )\n\n• Cruz (1.2 W/kg\, Cat D):\n  - Watts of the Wild (https://zwiftins
+ ider.com/route/watts-of-the-wild/)\n  - Classique (https://zwiftinsider.co
+ m/route/classique/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Tempus Fugit (ht
+ tps://zwiftinsider.com/route/tempus-fugit/)\n  - The Fan Flats (https://zw
+ iftinsider.com/route/the-fan-flats/)\n\n• Bernie (1.6 W/kg\, Cat D):\n  
+ - Waisted 8 (https://zwiftinsider.com/route/waisted-8/)\n  - Classique Rev
+ erse (https://zwiftinsider.com/route/classique-reverse/)\n\n• Miguel (1.
+ 8 W/kg\, Cat D):\n  - Ocean Lava Cliffside Loop (https://zwiftinsider.com/
+ route/ocean-lava-cliffside-loop/)\n  - Cobbled Climbs (https://zwiftinside
+ r.com/route/cobbled-climbs/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Volcano 
+ Flat (https://zwiftinsider.com/route/volcano-flat/)\n  - London Calling (h
+ ttps://zwiftinsider.com/route/london-calling/)\n\n• Maria (2.2 W/kg\, Ca
+ t D):\n  - Flat Route (https://zwiftinsider.com/route/flat-route/)\n  - Gr
+ eatest London Flat (https://zwiftinsider.com/route/greatest-london-flat/)
+ \n\n• Betty (2.4 W/kg\, Cat D):\n  - Sugar Cookie (https://zwiftinsider.
+ com/route/sugar-cookie/)\n  - Richmond Circuit (https://zwiftinsider.com/r
+ oute/richmond-circuit/)\n\n• Coco (2.6 W/kg\, Cat C):\n  - Volcano Circu
+ it (https://zwiftinsider.com/route/volcano-circuit/)\n  - London Flat (htt
+ ps://zwiftinsider.com/route/london-flat/)\n\n• Yumi (2.9 W/kg\, Cat C):
+ \n  - The Big Ring (https://zwiftinsider.com/route/the-big-ring/)\n  - Gre
+ atest London Flat (https://zwiftinsider.com/route/greatest-london-flat/)\n
+ \n• Jacques (3.2 W/kg\, Cat B):\n  - Two Bridges Loop (https://zwiftinsi
+ der.com/route/two-bridges-loop/)\n  - The Fan Flats (https://zwiftinsider.
+ com/route/the-fan-flats/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Sand and S
+ equoias (https://zwiftinsider.com/route/sand-and-sequoias/)\n  - Greater L
+ ondon Flat (https://zwiftinsider.com/route/greater-london-flat/)\n\n• Co
+ nstance (4.2 W/kg\, Cat A):\n  - Watopia’s Waistband (https://zwiftinsid
+ er.com/route/watopias-waistband/)\n  - London Calling (https://zwiftinside
+ r.com/route/london-calling/)\n\nSchedule source: https://zwiftinsider.com/
+ robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20261231-20261231@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2026-12-31\nSwap time: 00:00 Pacifi
+ c Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Beach Island Loop
+  (https://zwiftinsider.com/route/beach-island-loop/)\n  - Castle Crit (htt
+ ps://zwiftinsider.com/route/castle-crit/)\n\n• Taylor (1.0 W/kg\, Cat D)
+ :\n  - Watts of the Wild (https://zwiftinsider.com/route/watts-of-the-wild
+ /)\n  - Outer Scotland (https://zwiftinsider.com/route/outer-scotland/)\n
+ \n• Cruz (1.2 W/kg\, Cat D):\n  - Tempus Fugit (https://zwiftinsider.com
+ /route/tempus-fugit/)\n  - Rooftop Rendezvous (https://zwiftinsider.com/ro
+ ute/rooftop-rendezvous/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Waisted 8 (
+ https://zwiftinsider.com/route/waisted-8/)\n  - Farmland Loop (https://zwi
+ ftinsider.com/route/farmland-loop/)\n\n• Bernie (1.6 W/kg\, Cat D):\n  -
+  Ocean Lava Cliffside Loop (https://zwiftinsider.com/route/ocean-lava-clif
+ fside-loop/)\n  - Turf N Surf (https://zwiftinsider.com/route/turf-n-surf/
+ )\n\n• Miguel (1.8 W/kg\, Cat D):\n  - Volcano Flat (https://zwiftinside
+ r.com/route/volcano-flat/)\n  - BRAEk-fast Crits and Grits (https://zwifti
+ nsider.com/route/braek-fast-crits-and-grits/)\n\n• Dani (2.0 W/kg\, Cat 
+ D):\n  - Flat Route (https://zwiftinsider.com/route/flat-route/)\n  - Neon
+  Flats (https://zwiftinsider.com/route/neon-flats/)\n\n• Maria (2.2 W/kg
+ \, Cat D):\n  - Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/
+ )\n  - Neokyo All-Nighter (https://zwiftinsider.com/route/neokyo-all-night
+ er/)\n\n• Betty (2.4 W/kg\, Cat D):\n  - Volcano Circuit (https://zwifti
+ nsider.com/route/volcano-circuit/)\n  - Two Village Loop (https://zwiftins
+ ider.com/route/two-village-loop/)\n\n• Coco (2.6 W/kg\, Cat C):\n  - The
+  Big Ring (https://zwiftinsider.com/route/the-big-ring/)\n  - Island Hoppe
+ r (https://zwiftinsider.com/route/island-hopper/)\n\n• Yumi (2.9 W/kg\, 
+ Cat C):\n  - Two Bridges Loop (https://zwiftinsider.com/route/two-bridges-
+ loop/)\n  - The Muckle Yin (https://zwiftinsider.com/route/the-muckle-yin/
+ )\n\n• Jacques (3.2 W/kg\, Cat B):\n  - Sand and Sequoias (https://zwift
+ insider.com/route/sand-and-sequoias/)\n  - Sleepless City (https://zwiftin
+ sider.com/route/sleepless-city/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Wat
+ opia’s Waistband (https://zwiftinsider.com/route/watopias-waistband/)\n 
+  - Suki’s Playground (https://zwiftinsider.com/route/sukis-playground/)
+ \n\n• Constance (4.2 W/kg\, Cat A):\n  - Big Flat 8 (https://zwiftinside
+ r.com/route/big-flat-8/)\n  - Three Village Loop (https://zwiftinsider.com
+ /route/three-village-loop/)\n\nSchedule source: https://zwiftinsider.com/r
+ obopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270101-20270101@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-01\nSwap time: 00:00 Pacifi
+ c Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Watts of the Wild
+  (https://zwiftinsider.com/route/watts-of-the-wild/)\n  - Castle Crit (htt
+ ps://zwiftinsider.com/route/castle-crit/)\n\n• Taylor (1.0 W/kg\, Cat D)
+ :\n  - Tempus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n  - Ou
+ ter Scotland (https://zwiftinsider.com/route/outer-scotland/)\n\n• Cruz 
+ (1.2 W/kg\, Cat D):\n  - Waisted 8 (https://zwiftinsider.com/route/waisted
+ -8/)\n  - Rooftop Rendezvous (https://zwiftinsider.com/route/rooftop-rende
+ zvous/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Ocean Lava Cliffside Loop (h
+ ttps://zwiftinsider.com/route/ocean-lava-cliffside-loop/)\n  - Farmland Lo
+ op (https://zwiftinsider.com/route/farmland-loop/)\n\n• Bernie (1.6 W/kg
+ \, Cat D):\n  - Volcano Flat (https://zwiftinsider.com/route/volcano-flat/
+ )\n  - Turf N Surf (https://zwiftinsider.com/route/turf-n-surf/)\n\n• Mi
+ guel (1.8 W/kg\, Cat D):\n  - Flat Route (https://zwiftinsider.com/route/f
+ lat-route/)\n  - BRAEk-fast Crits and Grits (https://zwiftinsider.com/rout
+ e/braek-fast-crits-and-grits/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Sugar 
+ Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n  - Neon Flats (htt
+ ps://zwiftinsider.com/route/neon-flats/)\n\n• Maria (2.2 W/kg\, Cat D):
+ \n  - Volcano Circuit (https://zwiftinsider.com/route/volcano-circuit/)\n 
+  - Neokyo All-Nighter (https://zwiftinsider.com/route/neokyo-all-nighter/)
+ \n\n• Betty (2.4 W/kg\, Cat D):\n  - The Big Ring (https://zwiftinsider.
+ com/route/the-big-ring/)\n  - Two Village Loop (https://zwiftinsider.com/r
+ oute/two-village-loop/)\n\n• Coco (2.6 W/kg\, Cat C):\n  - Two Bridges L
+ oop (https://zwiftinsider.com/route/two-bridges-loop/)\n  - Island Hopper 
+ (https://zwiftinsider.com/route/island-hopper/)\n\n• Yumi (2.9 W/kg\, Ca
+ t C):\n  - Sand and Sequoias (https://zwiftinsider.com/route/sand-and-sequ
+ oias/)\n  - The Muckle Yin (https://zwiftinsider.com/route/the-muckle-yin/
+ )\n\n• Jacques (3.2 W/kg\, Cat B):\n  - Watopia’s Waistband (https://z
+ wiftinsider.com/route/watopias-waistband/)\n  - Sleepless City (https://zw
+ iftinsider.com/route/sleepless-city/)\n\n• Genie (3.7 W/kg\, Cat B):\n  
+ - Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)\n  - Suki’s Pl
+ ayground (https://zwiftinsider.com/route/sukis-playground/)\n\n• Constan
+ ce (4.2 W/kg\, Cat A):\n  - Tick Tock (https://zwiftinsider.com/route/tick
+ -tock/)\n  - Three Village Loop (https://zwiftinsider.com/route/three-vill
+ age-loop/)\n\nSchedule source: https://zwiftinsider.com/robopacer-schedule
+ /
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270102-20270102@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-02\nSwap time: 00:00 Pacifi
+ c Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Watts of the Wild
+  (https://zwiftinsider.com/route/watts-of-the-wild/)\n  - The Fan Flats (h
+ ttps://zwiftinsider.com/route/the-fan-flats/)\n\n• Taylor (1.0 W/kg\, Ca
+ t D):\n  - Tempus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n  
+ - Richmond Circuit (https://zwiftinsider.com/route/richmond-circuit/)\n\n
+ • Cruz (1.2 W/kg\, Cat D):\n  - Waisted 8 (https://zwiftinsider.com/rout
+ e/waisted-8/)\n  - Innsbruckring (https://zwiftinsider.com/route/innsbruck
+ ring/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Ocean Lava Cliffside Loop (ht
+ tps://zwiftinsider.com/route/ocean-lava-cliffside-loop/)\n  - Cobbled Clim
+ bs (https://zwiftinsider.com/route/cobbled-climbs/)\n\n• Bernie (1.6 W/k
+ g\, Cat D):\n  - Volcano Flat (https://zwiftinsider.com/route/volcano-flat
+ /)\n  - Richmond Circuit (https://zwiftinsider.com/route/richmond-circuit/
+ )\n\n• Miguel (1.8 W/kg\, Cat D):\n  - Flat Route (https://zwiftinsider.
+ com/route/flat-route/)\n  - The Fan Flats (https://zwiftinsider.com/route/
+ the-fan-flats/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Sugar Cookie (https:/
+ /zwiftinsider.com/route/sugar-cookie/)\n  - Innsbruckring (https://zwiftin
+ sider.com/route/innsbruckring/)\n\n• Maria (2.2 W/kg\, Cat D):\n  - Volc
+ ano Circuit (https://zwiftinsider.com/route/volcano-circuit/)\n  - Cobbled
+  Climbs (https://zwiftinsider.com/route/cobbled-climbs/)\n\n• Betty (2.4
+  W/kg\, Cat D):\n  - The Big Ring (https://zwiftinsider.com/route/the-big-
+ ring/)\n  - Richmond Circuit (https://zwiftinsider.com/route/richmond-circ
+ uit/)\n\n• Coco (2.6 W/kg\, Cat C):\n  - Two Bridges Loop (https://zwift
+ insider.com/route/two-bridges-loop/)\n  - Cobbled Climbs (https://zwiftins
+ ider.com/route/cobbled-climbs/)\n\n• Yumi (2.9 W/kg\, Cat C):\n  - Sand 
+ and Sequoias (https://zwiftinsider.com/route/sand-and-sequoias/)\n  - Inns
+ bruckring (https://zwiftinsider.com/route/innsbruckring/)\n\n• Jacques (
+ 3.2 W/kg\, Cat B):\n  - Watopia’s Waistband (https://zwiftinsider.com/ro
+ ute/watopias-waistband/)\n  - The Fan Flats (https://zwiftinsider.com/rout
+ e/the-fan-flats/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Big Flat 8 (https:
+ //zwiftinsider.com/route/big-flat-8/)\n  - Richmond Circuit (https://zwift
+ insider.com/route/richmond-circuit/)\n\n• Constance (4.2 W/kg\, Cat A):
+ \n  - Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n  - The Fan F
+ lats (https://zwiftinsider.com/route/the-fan-flats/)\n\nSchedule source: h
+ ttps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270103-20270103@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-03\nSwap time: 00:00 Pacifi
+ c Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Watts of the Wild
+  (https://zwiftinsider.com/route/watts-of-the-wild/)\n  - Innsbruckring (h
+ ttps://zwiftinsider.com/route/innsbruckring/)\n\n• Taylor (1.0 W/kg\, Ca
+ t D):\n  - Tempus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n  
+ - Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climbs/)\n\n• C
+ ruz (1.2 W/kg\, Cat D):\n  - Waisted 8 (https://zwiftinsider.com/route/wai
+ sted-8/)\n  - Richmond Circuit (https://zwiftinsider.com/route/richmond-ci
+ rcuit/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Ocean Lava Cliffside Loop (h
+ ttps://zwiftinsider.com/route/ocean-lava-cliffside-loop/)\n  - The Fan Fla
+ ts (https://zwiftinsider.com/route/the-fan-flats/)\n\n• Bernie (1.6 W/kg
+ \, Cat D):\n  - Volcano Flat (https://zwiftinsider.com/route/volcano-flat/
+ )\n  - Innsbruckring (https://zwiftinsider.com/route/innsbruckring/)\n\n
+ • Miguel (1.8 W/kg\, Cat D):\n  - Flat Route (https://zwiftinsider.com/r
+ oute/flat-route/)\n  - Cobbled Climbs (https://zwiftinsider.com/route/cobb
+ led-climbs/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Sugar Cookie (https://zw
+ iftinsider.com/route/sugar-cookie/)\n  - The Fan Flats (https://zwiftinsid
+ er.com/route/the-fan-flats/)\n\n• Maria (2.2 W/kg\, Cat D):\n  - Volcano
+  Circuit (https://zwiftinsider.com/route/volcano-circuit/)\n  - Richmond C
+ ircuit (https://zwiftinsider.com/route/richmond-circuit/)\n\n• Betty (2.
+ 4 W/kg\, Cat D):\n  - The Big Ring (https://zwiftinsider.com/route/the-big
+ -ring/)\n  - Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climbs
+ /)\n\n• Coco (2.6 W/kg\, Cat C):\n  - Two Bridges Loop (https://zwiftins
+ ider.com/route/two-bridges-loop/)\n  - Innsbruckring (https://zwiftinsider
+ .com/route/innsbruckring/)\n\n• Yumi (2.9 W/kg\, Cat C):\n  - Sand and S
+ equoias (https://zwiftinsider.com/route/sand-and-sequoias/)\n  - Richmond 
+ Circuit (https://zwiftinsider.com/route/richmond-circuit/)\n\n• Jacques 
+ (3.2 W/kg\, Cat B):\n  - Watopia’s Waistband (https://zwiftinsider.com/r
+ oute/watopias-waistband/)\n  - Cobbled Climbs (https://zwiftinsider.com/ro
+ ute/cobbled-climbs/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Big Flat 8 (htt
+ ps://zwiftinsider.com/route/big-flat-8/)\n  - The Fan Flats (https://zwift
+ insider.com/route/the-fan-flats/)\n\n• Constance (4.2 W/kg\, Cat A):\n  
+ - Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n  - Innsbruckring
+  (https://zwiftinsider.com/route/innsbruckring/)\n\nSchedule source: https
+ ://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270104-20270106@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-04 to 2027-01-06\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Tem
+ pus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n  - Classique Re
+ verse (https://zwiftinsider.com/route/classique-reverse/)\n\n• Taylor (1
+ .0 W/kg\, Cat D):\n  - Waisted 8 (https://zwiftinsider.com/route/waisted-8
+ /)\n  - Classique (https://zwiftinsider.com/route/classique/)\n\n• Cruz 
+ (1.2 W/kg\, Cat D):\n  - Ocean Lava Cliffside Loop (https://zwiftinsider.c
+ om/route/ocean-lava-cliffside-loop/)\n  - Greater London Flat (https://zwi
+ ftinsider.com/route/greater-london-flat/)\n\n• Mochi (1.4 W/kg\, Cat D):
+ \n  - Volcano Flat (https://zwiftinsider.com/route/volcano-flat/)\n  - Tou
+ r of Tewit Well (https://zwiftinsider.com/route/tour-of-tewit-well/)\n\n
+ • Bernie (1.6 W/kg\, Cat D):\n  - Flat Route (https://zwiftinsider.com/r
+ oute/flat-route/)\n  - Classique (https://zwiftinsider.com/route/classique
+ /)\n\n• Miguel (1.8 W/kg\, Cat D):\n  - Sugar Cookie (https://zwiftinsid
+ er.com/route/sugar-cookie/)\n  - Royal Pump Room 8 (https://zwiftinsider.c
+ om/route/royal-pump-room-8/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Volcano 
+ Circuit (https://zwiftinsider.com/route/volcano-circuit/)\n  - Classique R
+ everse (https://zwiftinsider.com/route/classique-reverse/)\n\n• Maria (2
+ .2 W/kg\, Cat D):\n  - The Big Ring (https://zwiftinsider.com/route/the-bi
+ g-ring/)\n  - London Calling (https://zwiftinsider.com/route/london-callin
+ g/)\n\n• Betty (2.4 W/kg\, Cat D):\n  - Two Bridges Loop (https://zwifti
+ nsider.com/route/two-bridges-loop/)\n  - Duchy Estate (https://zwiftinside
+ r.com/route/duchy-estate/)\n\n• Coco (2.6 W/kg\, Cat C):\n  - Sand and S
+ equoias (https://zwiftinsider.com/route/sand-and-sequoias/)\n  - Greatest 
+ London Flat (https://zwiftinsider.com/route/greatest-london-flat/)\n\n• 
+ Yumi (2.9 W/kg\, Cat C):\n  - Watopia’s Waistband (https://zwiftinsider.
+ com/route/watopias-waistband/)\n  - Tour of Tewit Well (https://zwiftinsid
+ er.com/route/tour-of-tewit-well/)\n\n• Jacques (3.2 W/kg\, Cat B):\n  - 
+ Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)\n  - London Flat (
+ https://zwiftinsider.com/route/london-flat/)\n\n• Genie (3.7 W/kg\, Cat 
+ B):\n  - Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n  - London
+  Calling (https://zwiftinsider.com/route/london-calling/)\n\n• Constance
+  (4.2 W/kg\, Cat A):\n  - Triple Flat Loops (https://zwiftinsider.com/rout
+ e/triple-flat-loops/)\n  - Royal Pump Room 8 (https://zwiftinsider.com/rou
+ te/royal-pump-room-8/)\n\nSchedule source: https://zwiftinsider.com/robopa
+ cer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270107-20270108@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-07 to 2027-01-08\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Tem
+ pus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n  - Champs-Élys
+ ées (https://zwiftinsider.com/route/champs-elysees/)\n\n• Taylor (1.0 W
+ /kg\, Cat D):\n  - Waisted 8 (https://zwiftinsider.com/route/waisted-8/)\n
+   - Douce France (https://zwiftinsider.com/route/douce-france/)\n\n• Cru
+ z (1.2 W/kg\, Cat D):\n  - Ocean Lava Cliffside Loop (https://zwiftinsider
+ .com/route/ocean-lava-cliffside-loop/)\n  - Roule Ma Poule (https://zwifti
+ nsider.com/route/roule-ma-poule/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Vo
+ lcano Flat (https://zwiftinsider.com/route/volcano-flat/)\n  - Croissant (
+ https://zwiftinsider.com/route/croissant/)\n\n• Bernie (1.6 W/kg\, Cat D
+ ):\n  - Flat Route (https://zwiftinsider.com/route/flat-route/)\n  - Loop 
+ de loop de loop (https://zwiftinsider.com/route/loop-de-loop-de-loop/)\n\n
+ • Miguel (1.8 W/kg\, Cat D):\n  - Sugar Cookie (https://zwiftinsider.com
+ /route/sugar-cookie/)\n  - Sacre Bleu (https://zwiftinsider.com/route/sacr
+ e-bleu/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Volcano Circuit (https://zwi
+ ftinsider.com/route/volcano-circuit/)\n  - Casse-Pattes (https://zwiftinsi
+ der.com/route/casse-pattes/)\n\n• Maria (2.2 W/kg\, Cat D):\n  - The Big
+  Ring (https://zwiftinsider.com/route/the-big-ring/)\n  - Double Espresso 
+ (https://zwiftinsider.com/route/double-espresso/)\n\n• Betty (2.4 W/kg\,
+  Cat D):\n  - Two Bridges Loop (https://zwiftinsider.com/route/two-bridges
+ -loop/)\n  - Petit Boucle (https://zwiftinsider.com/route/petit-boucle/)\n
+ \n• Coco (2.6 W/kg\, Cat C):\n  - Sand and Sequoias (https://zwiftinside
+ r.com/route/sand-and-sequoias/)\n  - Lutece Express (https://zwiftinsider.
+ com/route/lutece-express/)\n\n• Yumi (2.9 W/kg\, Cat C):\n  - Watopia’
+ s Waistband (https://zwiftinsider.com/route/watopias-waistband/)\n  - Knig
+ hts of the Roundabout (https://zwiftinsider.com/route/knights-of-the-round
+ about/)\n\n• Jacques (3.2 W/kg\, Cat B):\n  - Big Flat 8 (https://zwifti
+ nsider.com/route/big-flat-8/)\n  - Tire-Bouchon (https://zwiftinsider.com/
+ route/tire-bouchon/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Tick Tock (http
+ s://zwiftinsider.com/route/tick-tock/)\n  - Montmartre Mixer (https://zwif
+ tinsider.com/route/montmartre-mixer/)\n\n• Constance (4.2 W/kg\, Cat A):
+ \n  - Triple Flat Loops (https://zwiftinsider.com/route/triple-flat-loops/
+ )\n  - Gentil 8 (https://zwiftinsider.com/route/gentil-8/)\n\nSchedule sou
+ rce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270109-20270110@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-09 to 2027-01-10\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Tem
+ pus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n  - Toefield Tor
+ nado (https://zwiftinsider.com/route/toefield-tornado/)\n\n• Taylor (1.0
+  W/kg\, Cat D):\n  - Waisted 8 (https://zwiftinsider.com/route/waisted-8/)
+ \n  - Country to Coastal (https://zwiftinsider.com/route/country-to-coasta
+ l/)\n\n• Cruz (1.2 W/kg\, Cat D):\n  - Ocean Lava Cliffside Loop (https:
+ //zwiftinsider.com/route/ocean-lava-cliffside-loop/)\n  - Wandering Flats 
+ (https://zwiftinsider.com/route/wandering-flats/)\n\n• Mochi (1.4 W/kg\,
+  Cat D):\n  - Volcano Flat (https://zwiftinsider.com/route/volcano-flat/)
+ \n  - Park Perimeter Loop (https://zwiftinsider.com/route/park-perimeter-l
+ oop/)\n\n• Bernie (1.6 W/kg\, Cat D):\n  - Flat Route (https://zwiftinsi
+ der.com/route/flat-route/)\n  - Sprinter’s Playground (https://zwiftinsi
+ der.com/route/sprinters-playground/)\n\n• Miguel (1.8 W/kg\, Cat D):\n  
+ - Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n  - Castle 
+ to Castle (https://zwiftinsider.com/route/castle-to-castle/)\n\n• Dani (
+ 2.0 W/kg\, Cat D):\n  - Volcano Circuit (https://zwiftinsider.com/route/vo
+ lcano-circuit/)\n  - Railways and Rooftops (https://zwiftinsider.com/route
+ /railways-and-rooftops/)\n\n• Maria (2.2 W/kg\, Cat D):\n  - The Big Rin
+ g (https://zwiftinsider.com/route/the-big-ring/)\n  - The 6 Train (https:/
+ /zwiftinsider.com/route/the-6-train/)\n\n• Betty (2.4 W/kg\, Cat D):\n  
+ - Two Bridges Loop (https://zwiftinsider.com/route/two-bridges-loop/)\n  -
+  Makuri 40 (https://zwiftinsider.com/route/makuri-40/)\n\n• Coco (2.6 W/
+ kg\, Cat C):\n  - Sand and Sequoias (https://zwiftinsider.com/route/sand-a
+ nd-sequoias/)\n  - Electric Loop (https://zwiftinsider.com/route/electric-
+ loop/)\n\n• Yumi (2.9 W/kg\, Cat C):\n  - Watopia’s Waistband (https:/
+ /zwiftinsider.com/route/watopias-waistband/)\n  - Times Square Circuit (ht
+ tps://zwiftinsider.com/route/times-square-circuit/)\n\n• Jacques (3.2 W/
+ kg\, Cat B):\n  - Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)
+ \n  - Bridges and Boardwalks (https://zwiftinsider.com/route/bridges-and-b
+ oardwalks/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Tick Tock (https://zwift
+ insider.com/route/tick-tock/)\n  - Island Outskirts (https://zwiftinsider.
+ com/route/island-outskirts/)\n\n• Constance (4.2 W/kg\, Cat A):\n  - Tri
+ ple Flat Loops (https://zwiftinsider.com/route/triple-flat-loops/)\n  - Me
+ ch Isle Loop (https://zwiftinsider.com/route/mech-isle-loop/)\n\nSchedule 
+ source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270111-20270113@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-11 to 2027-01-13\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Wai
+ sted 8 (https://zwiftinsider.com/route/waisted-8/)\n  - Three Musketeers (
+ https://zwiftinsider.com/route/three-musketeers/)\n\n• Taylor (1.0 W/kg
+ \, Cat D):\n  - Ocean Lava Cliffside Loop (https://zwiftinsider.com/route/
+ ocean-lava-cliffside-loop/)\n  - Crêpe Escape (https://zwiftinsider.com/r
+ oute/crepe-escape/)\n\n• Cruz (1.2 W/kg\, Cat D):\n  - Volcano Flat (htt
+ ps://zwiftinsider.com/route/volcano-flat/)\n  - Croissant (https://zwiftin
+ sider.com/route/croissant/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Flat Rou
+ te (https://zwiftinsider.com/route/flat-route/)\n  - Casse-Pattes (https:/
+ /zwiftinsider.com/route/casse-pattes/)\n\n• Bernie (1.6 W/kg\, Cat D):\n
+   - Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n  - Genti
+ l 8 (https://zwiftinsider.com/route/gentil-8/)\n\n• Miguel (1.8 W/kg\, C
+ at D):\n  - Volcano Circuit (https://zwiftinsider.com/route/volcano-circui
+ t/)\n  - Champs-Élysées (https://zwiftinsider.com/route/champs-elysees/)
+ \n\n• Dani (2.0 W/kg\, Cat D):\n  - The Big Ring (https://zwiftinsider.c
+ om/route/the-big-ring/)\n  - Petite Douleur (https://zwiftinsider.com/rout
+ e/petite-douleur/)\n\n• Maria (2.2 W/kg\, Cat D):\n  - Two Bridges Loop 
+ (https://zwiftinsider.com/route/two-bridges-loop/)\n  - Petit Boucle (http
+ s://zwiftinsider.com/route/petit-boucle/)\n\n• Betty (2.4 W/kg\, Cat D):
+ \n  - Sand and Sequoias (https://zwiftinsider.com/route/sand-and-sequoias/
+ )\n  - Montmartre Mixer (https://zwiftinsider.com/route/montmartre-mixer/)
+ \n\n• Coco (2.6 W/kg\, Cat C):\n  - Watopia’s Waistband (https://zwift
+ insider.com/route/watopias-waistband/)\n  - Sacre Bleu (https://zwiftinsid
+ er.com/route/sacre-bleu/)\n\n• Yumi (2.9 W/kg\, Cat C):\n  - Big Flat 8 
+ (https://zwiftinsider.com/route/big-flat-8/)\n  - La Boucle (https://zwift
+ insider.com/route/la-boucle/)\n\n• Jacques (3.2 W/kg\, Cat B):\n  - Tick
+  Tock (https://zwiftinsider.com/route/tick-tock/)\n  - Roule Ma Poule (htt
+ ps://zwiftinsider.com/route/roule-ma-poule/)\n\n• Genie (3.7 W/kg\, Cat 
+ B):\n  - Triple Flat Loops (https://zwiftinsider.com/route/triple-flat-loo
+ ps/)\n  - R.G.V (https://zwiftinsider.com/route/rgv/)\n\n• Constance (4.
+ 2 W/kg\, Cat A):\n  - Beach Island Loop (https://zwiftinsider.com/route/be
+ ach-island-loop/)\n  - Lutece Express (https://zwiftinsider.com/route/lute
+ ce-express/)\n\nSchedule source: https://zwiftinsider.com/robopacer-schedu
+ le/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270114-20270115@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-14 to 2027-01-15\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Wai
+ sted 8 (https://zwiftinsider.com/route/waisted-8/)\n  - Richmond Circuit (
+ https://zwiftinsider.com/route/richmond-circuit/)\n\n• Taylor (1.0 W/kg
+ \, Cat D):\n  - Ocean Lava Cliffside Loop (https://zwiftinsider.com/route/
+ ocean-lava-cliffside-loop/)\n  - Innsbruckring (https://zwiftinsider.com/r
+ oute/innsbruckring/)\n\n• Cruz (1.2 W/kg\, Cat D):\n  - Volcano Flat (ht
+ tps://zwiftinsider.com/route/volcano-flat/)\n  - The Fan Flats (https://zw
+ iftinsider.com/route/the-fan-flats/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  -
+  Flat Route (https://zwiftinsider.com/route/flat-route/)\n  - Richmond Cir
+ cuit (https://zwiftinsider.com/route/richmond-circuit/)\n\n• Bernie (1.6
+  W/kg\, Cat D):\n  - Sugar Cookie (https://zwiftinsider.com/route/sugar-co
+ okie/)\n  - Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climbs/
+ )\n\n• Miguel (1.8 W/kg\, Cat D):\n  - Volcano Circuit (https://zwiftins
+ ider.com/route/volcano-circuit/)\n  - Innsbruckring (https://zwiftinsider.
+ com/route/innsbruckring/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - The Big Rin
+ g (https://zwiftinsider.com/route/the-big-ring/)\n  - Cobbled Climbs (http
+ s://zwiftinsider.com/route/cobbled-climbs/)\n\n• Maria (2.2 W/kg\, Cat D
+ ):\n  - Two Bridges Loop (https://zwiftinsider.com/route/two-bridges-loop/
+ )\n  - The Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\n\n
+ • Betty (2.4 W/kg\, Cat D):\n  - Sand and Sequoias (https://zwiftinsider
+ .com/route/sand-and-sequoias/)\n  - Innsbruckring (https://zwiftinsider.co
+ m/route/innsbruckring/)\n\n• Coco (2.6 W/kg\, Cat C):\n  - Watopia’s W
+ aistband (https://zwiftinsider.com/route/watopias-waistband/)\n  - The Fan
+  Flats (https://zwiftinsider.com/route/the-fan-flats/)\n\n• Yumi (2.9 W/
+ kg\, Cat C):\n  - Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)
+ \n  - Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climbs/)\n\n
+ • Jacques (3.2 W/kg\, Cat B):\n  - Tick Tock (https://zwiftinsider.com/r
+ oute/tick-tock/)\n  - Richmond Circuit (https://zwiftinsider.com/route/ric
+ hmond-circuit/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Triple Flat Loops (h
+ ttps://zwiftinsider.com/route/triple-flat-loops/)\n  - Innsbruckring (http
+ s://zwiftinsider.com/route/innsbruckring/)\n\n• Constance (4.2 W/kg\, Ca
+ t A):\n  - Beach Island Loop (https://zwiftinsider.com/route/beach-island-
+ loop/)\n  - Richmond Circuit (https://zwiftinsider.com/route/richmond-circ
+ uit/)\n\nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270116-20270117@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-16 to 2027-01-17\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Wai
+ sted 8 (https://zwiftinsider.com/route/waisted-8/)\n  - Neokyo All-Nighter
+  (https://zwiftinsider.com/route/neokyo-all-nighter/)\n\n• Taylor (1.0 W
+ /kg\, Cat D):\n  - Ocean Lava Cliffside Loop (https://zwiftinsider.com/rou
+ te/ocean-lava-cliffside-loop/)\n  - Rolling Highlands (https://zwiftinside
+ r.com/route/rolling-highlands/)\n\n• Cruz (1.2 W/kg\, Cat D):\n  - Volca
+ no Flat (https://zwiftinsider.com/route/volcano-flat/)\n  - Island Hopper 
+ (https://zwiftinsider.com/route/island-hopper/)\n\n• Mochi (1.4 W/kg\, C
+ at D):\n  - Flat Route (https://zwiftinsider.com/route/flat-route/)\n  - S
+ leepless City (https://zwiftinsider.com/route/sleepless-city/)\n\n• Bern
+ ie (1.6 W/kg\, Cat D):\n  - Sugar Cookie (https://zwiftinsider.com/route/s
+ ugar-cookie/)\n  - Castle Crit (https://zwiftinsider.com/route/castle-crit
+ /)\n\n• Miguel (1.8 W/kg\, Cat D):\n  - Volcano Circuit (https://zwiftin
+ sider.com/route/volcano-circuit/)\n  - Rooftop Rendezvous (https://zwiftin
+ sider.com/route/rooftop-rendezvous/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - 
+ The Big Ring (https://zwiftinsider.com/route/the-big-ring/)\n  - Glasgow C
+ rit Circuit (https://zwiftinsider.com/route/glasgow-crit-circuit/)\n\n• 
+ Maria (2.2 W/kg\, Cat D):\n  - Two Bridges Loop (https://zwiftinsider.com/
+ route/two-bridges-loop/)\n  - Farmland Loop (https://zwiftinsider.com/rout
+ e/farmland-loop/)\n\n• Betty (2.4 W/kg\, Cat D):\n  - Sand and Sequoias 
+ (https://zwiftinsider.com/route/sand-and-sequoias/)\n  - Neon Flats (https
+ ://zwiftinsider.com/route/neon-flats/)\n\n• Coco (2.6 W/kg\, Cat C):\n  
+ - Watopia’s Waistband (https://zwiftinsider.com/route/watopias-waistband
+ /)\n  - Fine and Sandy (https://zwiftinsider.com/route/fine-and-sandy/)\n
+ \n• Yumi (2.9 W/kg\, Cat C):\n  - Big Flat 8 (https://zwiftinsider.com/r
+ oute/big-flat-8/)\n  - Loch Loop (https://zwiftinsider.com/route/loch-loop
+ /)\n\n• Jacques (3.2 W/kg\, Cat B):\n  - Tick Tock (https://zwiftinsider
+ .com/route/tick-tock/)\n  - Two Village Loop (https://zwiftinsider.com/rou
+ te/two-village-loop/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Triple Flat Lo
+ ops (https://zwiftinsider.com/route/triple-flat-loops/)\n  - Three Village
+  Loop (https://zwiftinsider.com/route/three-village-loop/)\n\n• Constanc
+ e (4.2 W/kg\, Cat A):\n  - Beach Island Loop (https://zwiftinsider.com/rou
+ te/beach-island-loop/)\n  - Turf N Surf (https://zwiftinsider.com/route/tu
+ rf-n-surf/)\n\nSchedule source: https://zwiftinsider.com/robopacer-schedul
+ e/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270118-20270120@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-18 to 2027-01-20\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Oce
+ an Lava Cliffside Loop (https://zwiftinsider.com/route/ocean-lava-cliffsid
+ e-loop/)\n  - Flatland Loop (https://zwiftinsider.com/route/flatland-loop/
+ )\n\n• Taylor (1.0 W/kg\, Cat D):\n  - Volcano Flat (https://zwiftinside
+ r.com/route/volcano-flat/)\n  - Avon Flyer (https://zwiftinsider.com/route
+ /avon-flyer/)\n\n• Cruz (1.2 W/kg\, Cat D):\n  - Flat Route (https://zwi
+ ftinsider.com/route/flat-route/)\n  - Suki’s Playground (https://zwiftin
+ sider.com/route/sukis-playground/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - S
+ ugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n  - Chasing th
+ e Sun (https://zwiftinsider.com/route/chasing-the-sun/)\n\n• Bernie (1.6
+  W/kg\, Cat D):\n  - Volcano Circuit (https://zwiftinsider.com/route/volca
+ no-circuit/)\n  - Tropic Rush (https://zwiftinsider.com/route/tropic-rush/
+ )\n\n• Miguel (1.8 W/kg\, Cat D):\n  - The Big Ring (https://zwiftinside
+ r.com/route/the-big-ring/)\n  - Issendorf Express (https://zwiftinsider.co
+ m/route/issendorf-express/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Two Bridg
+ es Loop (https://zwiftinsider.com/route/two-bridges-loop/)\n  - Country to
+  Coastal (https://zwiftinsider.com/route/country-to-coastal/)\n\n• Maria
+  (2.2 W/kg\, Cat D):\n  - Sand and Sequoias (https://zwiftinsider.com/rout
+ e/sand-and-sequoias/)\n  - Sprinter’s Playground (https://zwiftinsider.c
+ om/route/sprinters-playground/)\n\n• Betty (2.4 W/kg\, Cat D):\n  - Wato
+ pia’s Waistband (https://zwiftinsider.com/route/watopias-waistband/)\n  
+ - Prospect Park Loop (https://zwiftinsider.com/route/prospect-park-loop/)
+ \n\n• Coco (2.6 W/kg\, Cat C):\n  - Big Flat 8 (https://zwiftinsider.com
+ /route/big-flat-8/)\n  - Wandering Flats (https://zwiftinsider.com/route/w
+ andering-flats/)\n\n• Yumi (2.9 W/kg\, Cat C):\n  - Tick Tock (https://z
+ wiftinsider.com/route/tick-tock/)\n  - Turf N Surf (https://zwiftinsider.c
+ om/route/turf-n-surf/)\n\n• Jacques (3.2 W/kg\, Cat B):\n  - Triple Flat
+  Loops (https://zwiftinsider.com/route/triple-flat-loops/)\n  - Neokyo All
+ -Nighter (https://zwiftinsider.com/route/neokyo-all-nighter/)\n\n• Genie
+  (3.7 W/kg\, Cat B):\n  - Beach Island Loop (https://zwiftinsider.com/rout
+ e/beach-island-loop/)\n  - Astoria Line 8 (https://zwiftinsider.com/route/
+ astoria-line-8/)\n\n• Constance (4.2 W/kg\, Cat A):\n  - Watts of the Wi
+ ld (https://zwiftinsider.com/route/watts-of-the-wild/)\n  - Railways and R
+ ooftops (https://zwiftinsider.com/route/railways-and-rooftops/)\n\nSchedul
+ e source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270121-20270122@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-21 to 2027-01-22\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Oce
+ an Lava Cliffside Loop (https://zwiftinsider.com/route/ocean-lava-cliffsid
+ e-loop/)\n  - Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climb
+ s/)\n\n• Taylor (1.0 W/kg\, Cat D):\n  - Volcano Flat (https://zwiftinsi
+ der.com/route/volcano-flat/)\n  - Greatest London Flat (https://zwiftinsid
+ er.com/route/greatest-london-flat/)\n\n• Cruz (1.2 W/kg\, Cat D):\n  - F
+ lat Route (https://zwiftinsider.com/route/flat-route/)\n  - London Flat (h
+ ttps://zwiftinsider.com/route/london-flat/)\n\n• Mochi (1.4 W/kg\, Cat D
+ ):\n  - Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n  - C
+ lassique Reverse (https://zwiftinsider.com/route/classique-reverse/)\n\n
+ • Bernie (1.6 W/kg\, Cat D):\n  - Volcano Circuit (https://zwiftinsider.
+ com/route/volcano-circuit/)\n  - The Fan Flats (https://zwiftinsider.com/r
+ oute/the-fan-flats/)\n\n• Miguel (1.8 W/kg\, Cat D):\n  - The Big Ring (
+ https://zwiftinsider.com/route/the-big-ring/)\n  - Greater London Flat (ht
+ tps://zwiftinsider.com/route/greater-london-flat/)\n\n• Dani (2.0 W/kg\,
+  Cat D):\n  - Two Bridges Loop (https://zwiftinsider.com/route/two-bridges
+ -loop/)\n  - Richmond Circuit (https://zwiftinsider.com/route/richmond-cir
+ cuit/)\n\n• Maria (2.2 W/kg\, Cat D):\n  - Sand and Sequoias (https://zw
+ iftinsider.com/route/sand-and-sequoias/)\n  - Classique (https://zwiftinsi
+ der.com/route/classique/)\n\n• Betty (2.4 W/kg\, Cat D):\n  - Watopia’
+ s Waistband (https://zwiftinsider.com/route/watopias-waistband/)\n  - Lond
+ on Flat (https://zwiftinsider.com/route/london-flat/)\n\n• Coco (2.6 W/k
+ g\, Cat C):\n  - Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)\n
+   - London Calling (https://zwiftinsider.com/route/london-calling/)\n\n•
+  Yumi (2.9 W/kg\, Cat C):\n  - Tick Tock (https://zwiftinsider.com/route/t
+ ick-tock/)\n  - The Fan Flats (https://zwiftinsider.com/route/the-fan-flat
+ s/)\n\n• Jacques (3.2 W/kg\, Cat B):\n  - Triple Flat Loops (https://zwi
+ ftinsider.com/route/triple-flat-loops/)\n  - Greatest London Flat (https:/
+ /zwiftinsider.com/route/greatest-london-flat/)\n\n• Genie (3.7 W/kg\, Ca
+ t B):\n  - Beach Island Loop (https://zwiftinsider.com/route/beach-island-
+ loop/)\n  - Classique Reverse (https://zwiftinsider.com/route/classique-re
+ verse/)\n\n• Constance (4.2 W/kg\, Cat A):\n  - Watts of the Wild (https
+ ://zwiftinsider.com/route/watts-of-the-wild/)\n  - Cobbled Climbs (https:/
+ /zwiftinsider.com/route/cobbled-climbs/)\n\nSchedule source: https://zwift
+ insider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270123-20270124@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-23 to 2027-01-24\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Oce
+ an Lava Cliffside Loop (https://zwiftinsider.com/route/ocean-lava-cliffsid
+ e-loop/)\n  - R.G.V (https://zwiftinsider.com/route/rgv/)\n\n• Taylor (1
+ .0 W/kg\, Cat D):\n  - Volcano Flat (https://zwiftinsider.com/route/volcan
+ o-flat/)\n  - Tire-Bouchon (https://zwiftinsider.com/route/tire-bouchon/)
+ \n\n• Cruz (1.2 W/kg\, Cat D):\n  - Flat Route (https://zwiftinsider.com
+ /route/flat-route/)\n  - Double Espresso (https://zwiftinsider.com/route/d
+ ouble-espresso/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Sugar Cookie (https
+ ://zwiftinsider.com/route/sugar-cookie/)\n  - Knights of the Roundabout (h
+ ttps://zwiftinsider.com/route/knights-of-the-roundabout/)\n\n• Bernie (1
+ .6 W/kg\, Cat D):\n  - Volcano Circuit (https://zwiftinsider.com/route/vol
+ cano-circuit/)\n  - La Boucle (https://zwiftinsider.com/route/la-boucle/)
+ \n\n• Miguel (1.8 W/kg\, Cat D):\n  - The Big Ring (https://zwiftinsider
+ .com/route/the-big-ring/)\n  - Douce France (https://zwiftinsider.com/rout
+ e/douce-france/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Two Bridges Loop (ht
+ tps://zwiftinsider.com/route/two-bridges-loop/)\n  - Loop de loop de loop 
+ (https://zwiftinsider.com/route/loop-de-loop-de-loop/)\n\n• Maria (2.2 W
+ /kg\, Cat D):\n  - Sand and Sequoias (https://zwiftinsider.com/route/sand-
+ and-sequoias/)\n  - Three Musketeers (https://zwiftinsider.com/route/three
+ -musketeers/)\n\n• Betty (2.4 W/kg\, Cat D):\n  - Watopia’s Waistband 
+ (https://zwiftinsider.com/route/watopias-waistband/)\n  - Croissant (https
+ ://zwiftinsider.com/route/croissant/)\n\n• Coco (2.6 W/kg\, Cat C):\n  -
+  Big Flat 8 (https://zwiftinsider.com/route/big-flat-8/)\n  - Casse-Pattes
+  (https://zwiftinsider.com/route/casse-pattes/)\n\n• Yumi (2.9 W/kg\, Ca
+ t C):\n  - Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n  - Crê
+ pe Escape (https://zwiftinsider.com/route/crepe-escape/)\n\n• Jacques (3
+ .2 W/kg\, Cat B):\n  - Triple Flat Loops (https://zwiftinsider.com/route/t
+ riple-flat-loops/)\n  - Petite Douleur (https://zwiftinsider.com/route/pet
+ ite-douleur/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Beach Island Loop (htt
+ ps://zwiftinsider.com/route/beach-island-loop/)\n  - Sacre Bleu (https://z
+ wiftinsider.com/route/sacre-bleu/)\n\n• Constance (4.2 W/kg\, Cat A):\n 
+  - Watts of the Wild (https://zwiftinsider.com/route/watts-of-the-wild/)\n
+   - Champs-Élysées (https://zwiftinsider.com/route/champs-elysees/)\n\nS
+ chedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270125-20270127@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-25 to 2027-01-27\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Vol
+ cano Flat (https://zwiftinsider.com/route/volcano-flat/)\n  - BRAEk-fast C
+ rits and Grits (https://zwiftinsider.com/route/braek-fast-crits-and-grits/
+ )\n\n• Taylor (1.0 W/kg\, Cat D):\n  - Flat Route (https://zwiftinsider.
+ com/route/flat-route/)\n  - Castle to Castle (https://zwiftinsider.com/rou
+ te/castle-to-castle/)\n\n• Cruz (1.2 W/kg\, Cat D):\n  - Sugar Cookie (h
+ ttps://zwiftinsider.com/route/sugar-cookie/)\n  - Makuri 40 (https://zwift
+ insider.com/route/makuri-40/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Volcan
+ o Circuit (https://zwiftinsider.com/route/volcano-circuit/)\n  - Island Ho
+ pper (https://zwiftinsider.com/route/island-hopper/)\n\n• Bernie (1.6 W/
+ kg\, Cat D):\n  - The Big Ring (https://zwiftinsider.com/route/the-big-rin
+ g/)\n  - The Muckle Yin (https://zwiftinsider.com/route/the-muckle-yin/)\n
+ \n• Miguel (1.8 W/kg\, Cat D):\n  - Two Bridges Loop (https://zwiftinsid
+ er.com/route/two-bridges-loop/)\n  - Mech Isle Loop (https://zwiftinsider.
+ com/route/mech-isle-loop/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Sand and S
+ equoias (https://zwiftinsider.com/route/sand-and-sequoias/)\n  - Electric 
+ Loop (https://zwiftinsider.com/route/electric-loop/)\n\n• Maria (2.2 W/k
+ g\, Cat D):\n  - Watopia’s Waistband (https://zwiftinsider.com/route/wat
+ opias-waistband/)\n  - Sleepless City (https://zwiftinsider.com/route/slee
+ pless-city/)\n\n• Betty (2.4 W/kg\, Cat D):\n  - Big Flat 8 (https://zwi
+ ftinsider.com/route/big-flat-8/)\n  - Castle Crit (https://zwiftinsider.co
+ m/route/castle-crit/)\n\n• Coco (2.6 W/kg\, Cat C):\n  - Tick Tock (http
+ s://zwiftinsider.com/route/tick-tock/)\n  - Outer Scotland (https://zwifti
+ nsider.com/route/outer-scotland/)\n\n• Yumi (2.9 W/kg\, Cat C):\n  - Tri
+ ple Flat Loops (https://zwiftinsider.com/route/triple-flat-loops/)\n  - Ro
+ oftop Rendezvous (https://zwiftinsider.com/route/rooftop-rendezvous/)\n\n
+ • Jacques (3.2 W/kg\, Cat B):\n  - Beach Island Loop (https://zwiftinsid
+ er.com/route/beach-island-loop/)\n  - Farmland Loop (https://zwiftinsider.
+ com/route/farmland-loop/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Watts of t
+ he Wild (https://zwiftinsider.com/route/watts-of-the-wild/)\n  - Bridges a
+ nd Boardwalks (https://zwiftinsider.com/route/bridges-and-boardwalks/)\n\n
+ • Constance (4.2 W/kg\, Cat A):\n  - Tempus Fugit (https://zwiftinsider.
+ com/route/tempus-fugit/)\n  - Neon Flats (https://zwiftinsider.com/route/n
+ eon-flats/)\n\nSchedule source: https://zwiftinsider.com/robopacer-schedul
+ e/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270128-20270129@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-28 to 2027-01-29\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Vol
+ cano Flat (https://zwiftinsider.com/route/volcano-flat/)\n  - Duchy Estate
+  (https://zwiftinsider.com/route/duchy-estate/)\n\n• Taylor (1.0 W/kg\, 
+ Cat D):\n  - Flat Route (https://zwiftinsider.com/route/flat-route/)\n  - 
+ London Calling (https://zwiftinsider.com/route/london-calling/)\n\n• Cru
+ z (1.2 W/kg\, Cat D):\n  - Sugar Cookie (https://zwiftinsider.com/route/su
+ gar-cookie/)\n  - Greatest London Flat (https://zwiftinsider.com/route/gre
+ atest-london-flat/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Volcano Circuit 
+ (https://zwiftinsider.com/route/volcano-circuit/)\n  - London Flat (https:
+ //zwiftinsider.com/route/london-flat/)\n\n• Bernie (1.6 W/kg\, Cat D):\n
+   - The Big Ring (https://zwiftinsider.com/route/the-big-ring/)\n  - Great
+ er London Flat (https://zwiftinsider.com/route/greater-london-flat/)\n\n
+ • Miguel (1.8 W/kg\, Cat D):\n  - Two Bridges Loop (https://zwiftinsider
+ .com/route/two-bridges-loop/)\n  - Classique (https://zwiftinsider.com/rou
+ te/classique/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - Sand and Sequoias (htt
+ ps://zwiftinsider.com/route/sand-and-sequoias/)\n  - Tour of Tewit Well (h
+ ttps://zwiftinsider.com/route/tour-of-tewit-well/)\n\n• Maria (2.2 W/kg
+ \, Cat D):\n  - Watopia’s Waistband (https://zwiftinsider.com/route/wato
+ pias-waistband/)\n  - Greater London Flat (https://zwiftinsider.com/route/
+ greater-london-flat/)\n\n• Betty (2.4 W/kg\, Cat D):\n  - Big Flat 8 (ht
+ tps://zwiftinsider.com/route/big-flat-8/)\n  - Royal Pump Room 8 (https://
+ zwiftinsider.com/route/royal-pump-room-8/)\n\n• Coco (2.6 W/kg\, Cat C):
+ \n  - Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n  - Duchy Est
+ ate (https://zwiftinsider.com/route/duchy-estate/)\n\n• Yumi (2.9 W/kg\,
+  Cat C):\n  - Triple Flat Loops (https://zwiftinsider.com/route/triple-fla
+ t-loops/)\n  - Classique Reverse (https://zwiftinsider.com/route/classique
+ -reverse/)\n\n• Jacques (3.2 W/kg\, Cat B):\n  - Beach Island Loop (http
+ s://zwiftinsider.com/route/beach-island-loop/)\n  - Classique (https://zwi
+ ftinsider.com/route/classique/)\n\n• Genie (3.7 W/kg\, Cat B):\n  - Watt
+ s of the Wild (https://zwiftinsider.com/route/watts-of-the-wild/)\n  - Gre
+ atest London Flat (https://zwiftinsider.com/route/greatest-london-flat/)\n
+ \n• Constance (4.2 W/kg\, Cat A):\n  - Tempus Fugit (https://zwiftinside
+ r.com/route/tempus-fugit/)\n  - London Flat (https://zwiftinsider.com/rout
+ e/london-flat/)\n\nSchedule source: https://zwiftinsider.com/robopacer-sch
+ edule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-consolidated-20270130-20270131@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer
+DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-30 to 2027-01-31\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\n• Sofia (0.8 W/kg\, Cat D):\n  - Vol
+ cano Flat (https://zwiftinsider.com/route/volcano-flat/)\n  - Fine and San
+ dy (https://zwiftinsider.com/route/fine-and-sandy/)\n\n• Taylor (1.0 W/k
+ g\, Cat D):\n  - Flat Route (https://zwiftinsider.com/route/flat-route/)\n
+   - Two Village Loop (https://zwiftinsider.com/route/two-village-loop/)\n
+ \n• Cruz (1.2 W/kg\, Cat D):\n  - Sugar Cookie (https://zwiftinsider.com
+ /route/sugar-cookie/)\n  - Park Perimeter Loop (https://zwiftinsider.com/r
+ oute/park-perimeter-loop/)\n\n• Mochi (1.4 W/kg\, Cat D):\n  - Volcano C
+ ircuit (https://zwiftinsider.com/route/volcano-circuit/)\n  - Island Outsk
+ irts (https://zwiftinsider.com/route/island-outskirts/)\n\n• Bernie (1.6
+  W/kg\, Cat D):\n  - The Big Ring (https://zwiftinsider.com/route/the-big-
+ ring/)\n  - Three Village Loop (https://zwiftinsider.com/route/three-villa
+ ge-loop/)\n\n• Miguel (1.8 W/kg\, Cat D):\n  - Two Bridges Loop (https:/
+ /zwiftinsider.com/route/two-bridges-loop/)\n  - Flatland Loop (https://zwi
+ ftinsider.com/route/flatland-loop/)\n\n• Dani (2.0 W/kg\, Cat D):\n  - S
+ and and Sequoias (https://zwiftinsider.com/route/sand-and-sequoias/)\n  - 
+ Suki’s Playground (https://zwiftinsider.com/route/sukis-playground/)\n\n
+ • Maria (2.2 W/kg\, Cat D):\n  - Watopia’s Waistband (https://zwiftins
+ ider.com/route/watopias-waistband/)\n  - Toefield Tornado (https://zwiftin
+ sider.com/route/toefield-tornado/)\n\n• Betty (2.4 W/kg\, Cat D):\n  - B
+ ig Flat 8 (https://zwiftinsider.com/route/big-flat-8/)\n  - Chasing the Su
+ n (https://zwiftinsider.com/route/chasing-the-sun/)\n\n• Coco (2.6 W/kg
+ \, Cat C):\n  - Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n  -
+  Tropic Rush (https://zwiftinsider.com/route/tropic-rush/)\n\n• Yumi (2.
+ 9 W/kg\, Cat C):\n  - Triple Flat Loops (https://zwiftinsider.com/route/tr
+ iple-flat-loops/)\n  - Country to Coastal (https://zwiftinsider.com/route/
+ country-to-coastal/)\n\n• Jacques (3.2 W/kg\, Cat B):\n  - Beach Island 
+ Loop (https://zwiftinsider.com/route/beach-island-loop/)\n  - Gotham Grind
+  (https://zwiftinsider.com/route/gotham-grind/)\n\n• Genie (3.7 W/kg\, C
+ at B):\n  - Watts of the Wild (https://zwiftinsider.com/route/watts-of-the
+ -wild/)\n  - Island Hopper (https://zwiftinsider.com/route/island-hopper/)
+ \n\n• Constance (4.2 W/kg\, Cat A):\n  - Tempus Fugit (https://zwiftinsi
+ der.com/route/tempus-fugit/)\n  - Wandering Flats (https://zwiftinsider.co
+ m/route/wandering-flats/)\n\nSchedule source: https://zwiftinsider.com/rob
+ opacer-schedule/
+URL:https://zwiftinsider.com/robopacer-schedule/
+END:VEVENT
+END:VCALENDAR
