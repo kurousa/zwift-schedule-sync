@@ -35,20 +35,20 @@ GitHub Actionsによってリポジトリ内の `.ics` ファイルが毎日自�
    #### Climb Portal
    - 個別表示（推奨）:
      ```text
-     https://raw.githubusercontent.com/kurousa/zwift-climbportal-schedule-sync/main/dist/zwift_climb_portal.ics
+     https://raw.githubusercontent.com/kurousa/zwift-schedule-sync/main/dist/zwift_climb_portal.ics
      ```
    - 1日1件まとめ表示:
      ```text
-     https://raw.githubusercontent.com/kurousa/zwift-climbportal-schedule-sync/main/dist/zwift_climb_portal_consolidated.ics
+     https://raw.githubusercontent.com/kurousa/zwift-schedule-sync/main/dist/zwift_climb_portal_consolidated.ics
      ```
 
    #### RoboPacer
    - 全体まとめ版（全14人）:
      ```text
-     https://raw.githubusercontent.com/kurousa/zwift-climbportal-schedule-sync/main/dist/zwift_robopacer.ics
+     https://raw.githubusercontent.com/kurousa/zwift-schedule-sync/main/dist/zwift_robopacer.ics
      ```
    - ペーサー別（`dist/robopacer/<pacer>.ics`）:
-     ベースURLは `https://raw.githubusercontent.com/kurousa/zwift-climbportal-schedule-sync/main/dist/robopacer/` です。
+     ベースURLは `https://raw.githubusercontent.com/kurousa/zwift-schedule-sync/main/dist/robopacer/` です。
 
      | ペーサー | ペース | カテゴリ | ファイル名 |
      |---|---|---|---|
