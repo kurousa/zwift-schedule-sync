@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Taylor (1.0 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Tick Tock / London Flat
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nDate: 2026-12-28\n
+ Routes:\n- Tick Tock (https://zwiftinsider.com/route/tick-tock/)\n- London
+  Flat (https://zwiftinsider.com/route/london-flat/)\nSwap time: 00:00 Paci
+ fic Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/robopace
+ r-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Triple Flat Loops / Greater London Flat
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nDate: 2026-12-29\n
+ Routes:\n- Triple Flat Loops (https://zwiftinsider.com/route/triple-flat-l
+ oops/)\n- Greater London Flat (https://zwiftinsider.com/route/greater-lond
+ on-flat/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: h
+ ttps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/triple-flat-loops/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Beach Island Loop / Richmond Circuit
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nDate: 2026-12-30\n
+ Routes:\n- Beach Island Loop (https://zwiftinsider.com/route/beach-island-
+ loop/)\n- Richmond Circuit (https://zwiftinsider.com/route/richmond-circui
+ t/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https:/
+ /zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/beach-island-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Watts of the Wild / Outer Scotland
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nDate: 2026-12-31\n
+ Routes:\n- Watts of the Wild (https://zwiftinsider.com/route/watts-of-the-
+ wild/)\n- Outer Scotland (https://zwiftinsider.com/route/outer-scotland/)
+ \nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zw
+ iftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watts-of-the-wild/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Tempus Fugit / Outer Scotland
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nDate: 2027-01-01\n
+ Routes:\n- Tempus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n- 
+ Outer Scotland (https://zwiftinsider.com/route/outer-scotland/)\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.
+ com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Tempus Fugit / Richmond Circuit
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nDate: 2027-01-02\n
+ Routes:\n- Tempus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n- 
+ Richmond Circuit (https://zwiftinsider.com/route/richmond-circuit/)\nSwap 
+ time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsi
+ der.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Tempus Fugit / Cobbled Climbs
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nDate: 2027-01-03\n
+ Routes:\n- Tempus Fugit (https://zwiftinsider.com/route/tempus-fugit/)\n- 
+ Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climbs/)\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.
+ com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tempus-fugit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Waisted 8 / Classique
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-04
+  to 2027-01-06\nRoutes:\n- Waisted 8 (https://zwiftinsider.com/route/waist
+ ed-8/)\n- Classique (https://zwiftinsider.com/route/classique/)\nSwap time
+ : 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.
+ com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/waisted-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Waisted 8 / Douce France
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-07
+  to 2027-01-08\nRoutes:\n- Waisted 8 (https://zwiftinsider.com/route/waist
+ ed-8/)\n- Douce France (https://zwiftinsider.com/route/douce-france/)\nSwa
+ p time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftin
+ sider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/waisted-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Waisted 8 / Country to Coastal
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-09
+  to 2027-01-10\nRoutes:\n- Waisted 8 (https://zwiftinsider.com/route/waist
+ ed-8/)\n- Country to Coastal (https://zwiftinsider.com/route/country-to-co
+ astal/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: htt
+ ps://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/waisted-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Ocean Lava Cliffside Loop / Crêpe Escape
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-11
+  to 2027-01-13\nRoutes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider
+ .com/route/ocean-lava-cliffside-loop/)\n- Crêpe Escape (https://zwiftinsi
+ der.com/route/crepe-escape/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n
+ \nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Ocean Lava Cliffside Loop / Innsbruckring
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-14
+  to 2027-01-15\nRoutes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider
+ .com/route/ocean-lava-cliffside-loop/)\n- Innsbruckring (https://zwiftinsi
+ der.com/route/innsbruckring/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n
+ \nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Ocean Lava Cliffside Loop / Rolling Highlands
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-16
+  to 2027-01-17\nRoutes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider
+ .com/route/ocean-lava-cliffside-loop/)\n- Rolling Highlands (https://zwift
+ insider.com/route/rolling-highlands/)\nSwap time: 00:00 Pacific Time / 08:
+ 00 UTC\n\nSchedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Volcano Flat / Avon Flyer
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-18
+  to 2027-01-20\nRoutes:\n- Volcano Flat (https://zwiftinsider.com/route/vo
+ lcano-flat/)\n- Avon Flyer (https://zwiftinsider.com/route/avon-flyer/)\nS
+ wap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwift
+ insider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Volcano Flat / Greatest London Flat
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-21
+  to 2027-01-22\nRoutes:\n- Volcano Flat (https://zwiftinsider.com/route/vo
+ lcano-flat/)\n- Greatest London Flat (https://zwiftinsider.com/route/great
+ est-london-flat/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule s
+ ource: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Volcano Flat / Tire-Bouchon
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-23
+  to 2027-01-24\nRoutes:\n- Volcano Flat (https://zwiftinsider.com/route/vo
+ lcano-flat/)\n- Tire-Bouchon (https://zwiftinsider.com/route/tire-bouchon/
+ )\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://z
+ wiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Flat Route / Castle to Castle
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-25
+  to 2027-01-27\nRoutes:\n- Flat Route (https://zwiftinsider.com/route/flat
+ -route/)\n- Castle to Castle (https://zwiftinsider.com/route/castle-to-cas
+ tle/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https
+ ://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Flat Route / London Calling
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-28
+  to 2027-01-29\nRoutes:\n- Flat Route (https://zwiftinsider.com/route/flat
+ -route/)\n- London Calling (https://zwiftinsider.com/route/london-calling/
+ )\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://z
+ wiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Taylor 1.0 W/kg] Flat Route / Two Village Loop
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-taylor@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Taylor
+DESCRIPTION:Zwift RoboPacer: Taylor (1.0 W/kg\, Cat D)\nPeriod: 2027-01-30
+  to 2027-01-31\nRoutes:\n- Flat Route (https://zwiftinsider.com/route/flat
+ -route/)\n- Two Village Loop (https://zwiftinsider.com/route/two-village-l
+ oop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https
+ ://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+END:VCALENDAR

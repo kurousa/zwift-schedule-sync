@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Dani (2.0 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Waisted 8 / Greatest London Flat
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nDate: 2026-12-28\nRo
+ utes:\n- Waisted 8 (https://zwiftinsider.com/route/waisted-8/)\n- Greatest
+  London Flat (https://zwiftinsider.com/route/greatest-london-flat/)\nSwap 
+ time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsi
+ der.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/waisted-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Ocean Lava Cliffside Loop / Greater London Flat
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nDate: 2026-12-29\nRo
+ utes:\n- Ocean Lava Cliffside Loop (https://zwiftinsider.com/route/ocean-l
+ ava-cliffside-loop/)\n- Greater London Flat (https://zwiftinsider.com/rout
+ e/greater-london-flat/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSche
+ dule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/ocean-lava-cliffside-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Volcano Flat / London Calling
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nDate: 2026-12-30\nRo
+ utes:\n- Volcano Flat (https://zwiftinsider.com/route/volcano-flat/)\n- Lo
+ ndon Calling (https://zwiftinsider.com/route/london-calling/)\nSwap time: 
+ 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.co
+ m/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-flat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Flat Route / Neon Flats
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nDate: 2026-12-31\nRo
+ utes:\n- Flat Route (https://zwiftinsider.com/route/flat-route/)\n- Neon F
+ lats (https://zwiftinsider.com/route/neon-flats/)\nSwap time: 00:00 Pacifi
+ c Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/robopacer-
+ schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Sugar Cookie / Neon Flats
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nDate: 2027-01-01\nRo
+ utes:\n- Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n- Ne
+ on Flats (https://zwiftinsider.com/route/neon-flats/)\nSwap time: 00:00 Pa
+ cific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/robopa
+ cer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Sugar Cookie / Innsbruckring
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nDate: 2027-01-02\nRo
+ utes:\n- Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n- In
+ nsbruckring (https://zwiftinsider.com/route/innsbruckring/)\nSwap time: 00
+ :00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/
+ robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Sugar Cookie / The Fan Flats
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nDate: 2027-01-03\nRo
+ utes:\n- Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n- Th
+ e Fan Flats (https://zwiftinsider.com/route/the-fan-flats/)\nSwap time: 00
+ :00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/
+ robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Volcano Circuit / Classique Reverse
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-04 t
+ o 2027-01-06\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route/v
+ olcano-circuit/)\n- Classique Reverse (https://zwiftinsider.com/route/clas
+ sique-reverse/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sou
+ rce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Volcano Circuit / Casse-Pattes
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-07 t
+ o 2027-01-08\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route/v
+ olcano-circuit/)\n- Casse-Pattes (https://zwiftinsider.com/route/casse-pat
+ tes/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https
+ ://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Volcano Circuit / Railways and Rooftops
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-09 t
+ o 2027-01-10\nRoutes:\n- Volcano Circuit (https://zwiftinsider.com/route/v
+ olcano-circuit/)\n- Railways and Rooftops (https://zwiftinsider.com/route/
+ railways-and-rooftops/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSche
+ dule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] The Big Ring / Petite Douleur
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-11 t
+ o 2027-01-13\nRoutes:\n- The Big Ring (https://zwiftinsider.com/route/the-
+ big-ring/)\n- Petite Douleur (https://zwiftinsider.com/route/petite-douleu
+ r/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https:/
+ /zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] The Big Ring / Cobbled Climbs
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-14 t
+ o 2027-01-15\nRoutes:\n- The Big Ring (https://zwiftinsider.com/route/the-
+ big-ring/)\n- Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climb
+ s/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https:/
+ /zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] The Big Ring / Glasgow Crit Circuit
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-16 t
+ o 2027-01-17\nRoutes:\n- The Big Ring (https://zwiftinsider.com/route/the-
+ big-ring/)\n- Glasgow Crit Circuit (https://zwiftinsider.com/route/glasgow
+ -crit-circuit/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sou
+ rce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Two Bridges Loop / Country to Coastal
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-18 t
+ o 2027-01-20\nRoutes:\n- Two Bridges Loop (https://zwiftinsider.com/route/
+ two-bridges-loop/)\n- Country to Coastal (https://zwiftinsider.com/route/c
+ ountry-to-coastal/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule
+  source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Two Bridges Loop / Richmond Circuit
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-21 t
+ o 2027-01-22\nRoutes:\n- Two Bridges Loop (https://zwiftinsider.com/route/
+ two-bridges-loop/)\n- Richmond Circuit (https://zwiftinsider.com/route/ric
+ hmond-circuit/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sou
+ rce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Two Bridges Loop / Loop de loop de loop
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-23 t
+ o 2027-01-24\nRoutes:\n- Two Bridges Loop (https://zwiftinsider.com/route/
+ two-bridges-loop/)\n- Loop de loop de loop (https://zwiftinsider.com/route
+ /loop-de-loop-de-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSche
+ dule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Sand and Sequoias / Electric Loop
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-25 t
+ o 2027-01-27\nRoutes:\n- Sand and Sequoias (https://zwiftinsider.com/route
+ /sand-and-sequoias/)\n- Electric Loop (https://zwiftinsider.com/route/elec
+ tric-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source:
+  https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Sand and Sequoias / Tour of Tewit Well
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-28 t
+ o 2027-01-29\nRoutes:\n- Sand and Sequoias (https://zwiftinsider.com/route
+ /sand-and-sequoias/)\n- Tour of Tewit Well (https://zwiftinsider.com/route
+ /tour-of-tewit-well/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedu
+ le source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Dani 2.0 W/kg] Sand and Sequoias / Suki’s Playground
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-dani@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Dani
+DESCRIPTION:Zwift RoboPacer: Dani (2.0 W/kg\, Cat D)\nPeriod: 2027-01-30 t
+ o 2027-01-31\nRoutes:\n- Sand and Sequoias (https://zwiftinsider.com/route
+ /sand-and-sequoias/)\n- Suki’s Playground (https://zwiftinsider.com/rout
+ e/sukis-playground/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedul
+ e source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+END:VCALENDAR

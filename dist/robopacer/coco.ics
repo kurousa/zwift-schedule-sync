@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwift RoboPacer Schedule Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Zwift RoboPacer cycling route rotation schedule scraped from 
+ ZwiftInsider.
+X-WR-CALNAME:Zwift RoboPacer - Coco (2.6 W/kg)
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Flat Route / Greater London Flat
+DTSTART:20261228
+DTEND:20261229
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261228-20261228-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nDate: 2026-12-28\nRo
+ utes:\n- Flat Route (https://zwiftinsider.com/route/flat-route/)\n- Greate
+ r London Flat (https://zwiftinsider.com/route/greater-london-flat/)\nSwap 
+ time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsi
+ der.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/flat-route/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Sugar Cookie / Classique Reverse
+DTSTART:20261229
+DTEND:20261230
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261229-20261229-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nDate: 2026-12-29\nRo
+ utes:\n- Sugar Cookie (https://zwiftinsider.com/route/sugar-cookie/)\n- Cl
+ assique Reverse (https://zwiftinsider.com/route/classique-reverse/)\nSwap 
+ time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsi
+ der.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sugar-cookie/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Volcano Circuit / London Flat
+DTSTART:20261230
+DTEND:20261231
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261230-20261230-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nDate: 2026-12-30\nRo
+ utes:\n- Volcano Circuit (https://zwiftinsider.com/route/volcano-circuit/)
+ \n- London Flat (https://zwiftinsider.com/route/london-flat/)\nSwap time: 
+ 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.co
+ m/robopacer-schedule/
+URL:https://zwiftinsider.com/route/volcano-circuit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] The Big Ring / Island Hopper
+DTSTART:20261231
+DTEND:20270101
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20261231-20261231-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nDate: 2026-12-31\nRo
+ utes:\n- The Big Ring (https://zwiftinsider.com/route/the-big-ring/)\n- Is
+ land Hopper (https://zwiftinsider.com/route/island-hopper/)\nSwap time: 00
+ :00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsider.com/
+ robopacer-schedule/
+URL:https://zwiftinsider.com/route/the-big-ring/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Two Bridges Loop / Island Hopper
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270101-20270101-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nDate: 2027-01-01\nRo
+ utes:\n- Two Bridges Loop (https://zwiftinsider.com/route/two-bridges-loop
+ /)\n- Island Hopper (https://zwiftinsider.com/route/island-hopper/)\nSwap 
+ time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsi
+ der.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Two Bridges Loop / Cobbled Climbs
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270102-20270102-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nDate: 2027-01-02\nRo
+ utes:\n- Two Bridges Loop (https://zwiftinsider.com/route/two-bridges-loop
+ /)\n- Cobbled Climbs (https://zwiftinsider.com/route/cobbled-climbs/)\nSwa
+ p time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftin
+ sider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Two Bridges Loop / Innsbruckring
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270103-20270103-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nDate: 2027-01-03\nRo
+ utes:\n- Two Bridges Loop (https://zwiftinsider.com/route/two-bridges-loop
+ /)\n- Innsbruckring (https://zwiftinsider.com/route/innsbruckring/)\nSwap 
+ time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsi
+ der.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/two-bridges-loop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Sand and Sequoias / Greatest London Flat
+DTSTART:20270104
+DTEND:20270107
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270104-20270106-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-04 t
+ o 2027-01-06\nRoutes:\n- Sand and Sequoias (https://zwiftinsider.com/route
+ /sand-and-sequoias/)\n- Greatest London Flat (https://zwiftinsider.com/rou
+ te/greatest-london-flat/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSc
+ hedule source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Sand and Sequoias / Lutece Express
+DTSTART:20270107
+DTEND:20270109
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270107-20270108-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-07 t
+ o 2027-01-08\nRoutes:\n- Sand and Sequoias (https://zwiftinsider.com/route
+ /sand-and-sequoias/)\n- Lutece Express (https://zwiftinsider.com/route/lut
+ ece-express/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule sourc
+ e: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Sand and Sequoias / Electric Loop
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270109-20270110-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-09 t
+ o 2027-01-10\nRoutes:\n- Sand and Sequoias (https://zwiftinsider.com/route
+ /sand-and-sequoias/)\n- Electric Loop (https://zwiftinsider.com/route/elec
+ tric-loop/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source:
+  https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/sand-and-sequoias/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Watopia’s Waistband / Sacre Bleu
+DTSTART:20270111
+DTEND:20270114
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270111-20270113-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-11 t
+ o 2027-01-13\nRoutes:\n- Watopia’s Waistband (https://zwiftinsider.com/r
+ oute/watopias-waistband/)\n- Sacre Bleu (https://zwiftinsider.com/route/sa
+ cre-bleu/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: 
+ https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Watopia’s Waistband / The Fan Flats
+DTSTART:20270114
+DTEND:20270116
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270114-20270115-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-14 t
+ o 2027-01-15\nRoutes:\n- Watopia’s Waistband (https://zwiftinsider.com/r
+ oute/watopias-waistband/)\n- The Fan Flats (https://zwiftinsider.com/route
+ /the-fan-flats/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule so
+ urce: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Watopia’s Waistband / Fine and Sandy
+DTSTART:20270116
+DTEND:20270118
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270116-20270117-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-16 t
+ o 2027-01-17\nRoutes:\n- Watopia’s Waistband (https://zwiftinsider.com/r
+ oute/watopias-waistband/)\n- Fine and Sandy (https://zwiftinsider.com/rout
+ e/fine-and-sandy/)\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule 
+ source: https://zwiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/watopias-waistband/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Big Flat 8 / Wandering Flats
+DTSTART:20270118
+DTEND:20270121
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270118-20270120-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-18 t
+ o 2027-01-20\nRoutes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-fl
+ at-8/)\n- Wandering Flats (https://zwiftinsider.com/route/wandering-flats/
+ )\nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://z
+ wiftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Big Flat 8 / London Calling
+DTSTART:20270121
+DTEND:20270123
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270121-20270122-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-21 t
+ o 2027-01-22\nRoutes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-fl
+ at-8/)\n- London Calling (https://zwiftinsider.com/route/london-calling/)
+ \nSwap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zw
+ iftinsider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Big Flat 8 / Casse-Pattes
+DTSTART:20270123
+DTEND:20270125
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270123-20270124-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-23 t
+ o 2027-01-24\nRoutes:\n- Big Flat 8 (https://zwiftinsider.com/route/big-fl
+ at-8/)\n- Casse-Pattes (https://zwiftinsider.com/route/casse-pattes/)\nSwa
+ p time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftin
+ sider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/big-flat-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Tick Tock / Outer Scotland
+DTSTART:20270125
+DTEND:20270128
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270125-20270127-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-25 t
+ o 2027-01-27\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-to
+ ck/)\n- Outer Scotland (https://zwiftinsider.com/route/outer-scotland/)\nS
+ wap time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwift
+ insider.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Tick Tock / Duchy Estate
+DTSTART:20270128
+DTEND:20270130
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270128-20270129-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-28 t
+ o 2027-01-29\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-to
+ ck/)\n- Duchy Estate (https://zwiftinsider.com/route/duchy-estate/)\nSwap 
+ time: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinsi
+ der.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Coco 2.6 W/kg] Tick Tock / Tropic Rush
+DTSTART:20270130
+DTEND:20270201
+DTSTAMP:20261229T131621Z
+UID:zwift-robopacer-20270130-20270131-coco@robopacer
+CATEGORIES:Zwift,Cycling,RoboPacer,Coco
+DESCRIPTION:Zwift RoboPacer: Coco (2.6 W/kg\, Cat C)\nPeriod: 2027-01-30 t
+ o 2027-01-31\nRoutes:\n- Tick Tock (https://zwiftinsider.com/route/tick-to
+ ck/)\n- Tropic Rush (https://zwiftinsider.com/route/tropic-rush/)\nSwap ti
+ me: 00:00 Pacific Time / 08:00 UTC\n\nSchedule source: https://zwiftinside
+ r.com/robopacer-schedule/
+URL:https://zwiftinsider.com/route/tick-tock/
+END:VEVENT
+END:VCALENDAR
