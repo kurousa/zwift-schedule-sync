@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Two Bridges Loop / The Fan Flats
 DTSTART:20261228
 DTEND:20261229
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20261228-20261228-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2026-12-2
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Sand and Sequoias / Classique
 DTSTART:20261229
 DTEND:20261230
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20261229-20261229-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2026-12-2
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Watopia’s Waistband / London Calling
 DTSTART:20261230
 DTEND:20261231
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20261230-20261230-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2026-12-3
@@ -52,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Big Flat 8 / Three Village Loop
 DTSTART:20261231
 DTEND:20270101
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20261231-20261231-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2026-12-3
@@ -66,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Tick Tock / Three Village Loop
 DTSTART:20270101
 DTEND:20270102
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270101-20270101-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2027-01-0
@@ -80,7 +80,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Tick Tock / The Fan Flats
 DTSTART:20270102
 DTEND:20270103
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270102-20270102-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2027-01-0
@@ -94,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Tick Tock / Innsbruckring
 DTSTART:20270103
 DTEND:20270104
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270103-20270103-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nDate: 2027-01-0
@@ -108,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Triple Flat Loops / Royal Pump Room 8
 DTSTART:20270104
 DTEND:20270107
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270104-20270106-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Triple Flat Loops / Gentil 8
 DTSTART:20270107
 DTEND:20270109
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270107-20270108-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -136,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Triple Flat Loops / Mech Isle Loop
 DTSTART:20270109
 DTEND:20270111
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270109-20270110-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -150,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Beach Island Loop / Lutece Express
 DTSTART:20270111
 DTEND:20270114
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270111-20270113-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -164,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Beach Island Loop / Richmond Circuit
 DTSTART:20270114
 DTEND:20270116
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270114-20270115-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -178,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Beach Island Loop / Turf N Surf
 DTSTART:20270116
 DTEND:20270118
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270116-20270117-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -192,7 +192,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Watts of the Wild / Railways and Rooftops
 DTSTART:20270118
 DTEND:20270121
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270118-20270120-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -206,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Watts of the Wild / Cobbled Climbs
 DTSTART:20270121
 DTEND:20270123
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270121-20270122-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -220,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Watts of the Wild / Champs-Élysées
 DTSTART:20270123
 DTEND:20270125
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270123-20270124-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -234,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Tempus Fugit / Neon Flats
 DTSTART:20270125
 DTEND:20270128
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270125-20270127-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -248,7 +248,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Tempus Fugit / London Flat
 DTSTART:20270128
 DTEND:20270130
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270128-20270129-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01
@@ -262,7 +262,7 @@ BEGIN:VEVENT
 SUMMARY:[Constance 4.2 W/kg] Tempus Fugit / Wandering Flats
 DTSTART:20270130
 DTEND:20270201
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-20270130-20270131-constance@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Constance
 DESCRIPTION:Zwift RoboPacer: Constance (4.2 W/kg\, Cat A)\nPeriod: 2027-01

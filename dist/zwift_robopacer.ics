@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20261228
 DTEND:20261229
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20261228-20261228@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2026-12-28\nSwap time: 00:00 Pacifi
@@ -54,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20261229
 DTEND:20261230
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20261229-20261229@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2026-12-29\nSwap time: 00:00 Pacifi
@@ -98,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20261230
 DTEND:20261231
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20261230-20261230@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2026-12-30\nSwap time: 00:00 Pacifi
@@ -143,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20261231
 DTEND:20270101
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20261231-20261231@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2026-12-31\nSwap time: 00:00 Pacifi
@@ -188,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270101
 DTEND:20270102
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270101-20270101@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-01\nSwap time: 00:00 Pacifi
@@ -233,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270102
 DTEND:20270103
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270102-20270102@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-02\nSwap time: 00:00 Pacifi
@@ -277,7 +277,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270103
 DTEND:20270104
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270103-20270103@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-03\nSwap time: 00:00 Pacifi
@@ -321,7 +321,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270104
 DTEND:20270107
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270104-20270106@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-04 to 2027-01-06\nSwap time
@@ -366,7 +366,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270107
 DTEND:20270109
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270107-20270108@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-07 to 2027-01-08\nSwap time
@@ -410,7 +410,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270109
 DTEND:20270111
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270109-20270110@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-09 to 2027-01-10\nSwap time
@@ -455,7 +455,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270111
 DTEND:20270114
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270111-20270113@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-11 to 2027-01-13\nSwap time
@@ -499,7 +499,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270114
 DTEND:20270116
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270114-20270115@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-14 to 2027-01-15\nSwap time
@@ -543,7 +543,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270116
 DTEND:20270118
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270116-20270117@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-16 to 2027-01-17\nSwap time
@@ -588,7 +588,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270118
 DTEND:20270121
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270118-20270120@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-18 to 2027-01-20\nSwap time
@@ -633,7 +633,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270121
 DTEND:20270123
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270121-20270122@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-21 to 2027-01-22\nSwap time
@@ -678,7 +678,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270123
 DTEND:20270125
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270123-20270124@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-23 to 2027-01-24\nSwap time
@@ -722,7 +722,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270125
 DTEND:20270128
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270125-20270127@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-25 to 2027-01-27\nSwap time
@@ -767,7 +767,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270128
 DTEND:20270130
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270128-20270129@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-28 to 2027-01-29\nSwap time
@@ -812,7 +812,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift RoboPacer] Route Schedule (14 Pacers)
 DTSTART:20270130
 DTEND:20270201
-DTSTAMP:20261229T131621Z
+DTSTAMP:20261229T230725Z
 UID:zwift-robopacer-consolidated-20270130-20270131@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer
 DESCRIPTION:Zwift RoboPacer Schedule - 2027-01-30 to 2027-01-31\nSwap time
