@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Tempus Fugit / The Fan Flats
 DTSTART:20261228
 DTEND:20261229
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20261228-20261228-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2026-12-28\n
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Waisted 8 / London Calling
 DTSTART:20261229
 DTEND:20261230
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20261229-20261229-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2026-12-29\n
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Ocean Lava Cliffside Loop / Cobbled Climbs
 DTSTART:20261230
 DTEND:20261231
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20261230-20261230-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2026-12-30\n
@@ -52,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Volcano Flat / BRAEk-fast Crits and Grits
 DTSTART:20261231
 DTEND:20270101
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20261231-20261231-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2026-12-31\n
@@ -66,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Flat Route / BRAEk-fast Crits and Grits
 DTSTART:20270101
 DTEND:20270102
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270101-20270101-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2027-01-01\n
@@ -80,7 +80,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Flat Route / The Fan Flats
 DTSTART:20270102
 DTEND:20270103
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270102-20270102-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2027-01-02\n
@@ -94,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Flat Route / Cobbled Climbs
 DTSTART:20270103
 DTEND:20270104
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270103-20270103-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nDate: 2027-01-03\n
@@ -108,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Sugar Cookie / Royal Pump Room 8
 DTSTART:20270104
 DTEND:20270107
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270104-20270106-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-04
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Sugar Cookie / Sacre Bleu
 DTSTART:20270107
 DTEND:20270109
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270107-20270108-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-07
@@ -136,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Sugar Cookie / Castle to Castle
 DTSTART:20270109
 DTEND:20270111
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270109-20270110-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-09
@@ -150,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Volcano Circuit / Champs-Élysées
 DTSTART:20270111
 DTEND:20270114
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270111-20270113-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-11
@@ -164,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Volcano Circuit / Innsbruckring
 DTSTART:20270114
 DTEND:20270116
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270114-20270115-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-14
@@ -178,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Volcano Circuit / Rooftop Rendezvous
 DTSTART:20270116
 DTEND:20270118
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270116-20270117-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-16
@@ -192,7 +192,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] The Big Ring / Issendorf Express
 DTSTART:20270118
 DTEND:20270121
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270118-20270120-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-18
@@ -206,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] The Big Ring / Greater London Flat
 DTSTART:20270121
 DTEND:20270123
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270121-20270122-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-21
@@ -220,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] The Big Ring / Douce France
 DTSTART:20270123
 DTEND:20270125
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270123-20270124-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-23
@@ -234,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Two Bridges Loop / Mech Isle Loop
 DTSTART:20270125
 DTEND:20270128
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270125-20270127-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-25
@@ -248,7 +248,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Two Bridges Loop / Classique
 DTSTART:20270128
 DTEND:20270130
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270128-20270129-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-28
@@ -262,7 +262,7 @@ BEGIN:VEVENT
 SUMMARY:[Miguel 1.8 W/kg] Two Bridges Loop / Flatland Loop
 DTSTART:20270130
 DTEND:20270201
-DTSTAMP:20261230T231715Z
+DTSTAMP:20261231T231107Z
 UID:zwift-robopacer-20270130-20270131-miguel@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Miguel
 DESCRIPTION:Zwift RoboPacer: Miguel (1.8 W/kg\, Cat D)\nPeriod: 2027-01-30
