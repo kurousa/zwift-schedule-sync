@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Sugar Cookie / Richmond Circuit
 DTSTART:20261228
 DTEND:20261229
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20261228-20261228-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2026-12-28\nRo
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Volcano Circuit / Classique
 DTSTART:20261229
 DTEND:20261230
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20261229-20261229-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2026-12-29\nRo
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] The Big Ring / Greatest London Flat
 DTSTART:20261230
 DTEND:20261231
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20261230-20261230-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2026-12-30\nRo
@@ -52,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Two Bridges Loop / The Muckle Yin
 DTSTART:20261231
 DTEND:20270101
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20261231-20261231-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2026-12-31\nRo
@@ -66,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Sand and Sequoias / The Muckle Yin
 DTSTART:20270101
 DTEND:20270102
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270101-20270101-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2027-01-01\nRo
@@ -80,7 +80,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Sand and Sequoias / Innsbruckring
 DTSTART:20270102
 DTEND:20270103
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270102-20270102-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2027-01-02\nRo
@@ -94,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Sand and Sequoias / Richmond Circuit
 DTSTART:20270103
 DTEND:20270104
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270103-20270103-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nDate: 2027-01-03\nRo
@@ -108,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Watopia’s Waistband / Tour of Tewit Well
 DTSTART:20270104
 DTEND:20270107
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270104-20270106-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-04 t
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Watopia’s Waistband / Knights of the Roundabout
 DTSTART:20270107
 DTEND:20270109
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270107-20270108-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-07 t
@@ -136,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Watopia’s Waistband / Times Square Circuit
 DTSTART:20270109
 DTEND:20270111
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270109-20270110-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-09 t
@@ -150,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Big Flat 8 / La Boucle
 DTSTART:20270111
 DTEND:20270114
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270111-20270113-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-11 t
@@ -164,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Big Flat 8 / Cobbled Climbs
 DTSTART:20270114
 DTEND:20270116
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270114-20270115-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-14 t
@@ -178,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Big Flat 8 / Loch Loop
 DTSTART:20270116
 DTEND:20270118
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270116-20270117-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-16 t
@@ -192,7 +192,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Tick Tock / Turf N Surf
 DTSTART:20270118
 DTEND:20270121
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270118-20270120-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-18 t
@@ -206,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Tick Tock / The Fan Flats
 DTSTART:20270121
 DTEND:20270123
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270121-20270122-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-21 t
@@ -220,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Tick Tock / Crêpe Escape
 DTSTART:20270123
 DTEND:20270125
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270123-20270124-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-23 t
@@ -234,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Triple Flat Loops / Rooftop Rendezvous
 DTSTART:20270125
 DTEND:20270128
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270125-20270127-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-25 t
@@ -248,7 +248,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Triple Flat Loops / Classique Reverse
 DTSTART:20270128
 DTEND:20270130
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270128-20270129-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-28 t
@@ -262,7 +262,7 @@ BEGIN:VEVENT
 SUMMARY:[Yumi 2.9 W/kg] Triple Flat Loops / Country to Coastal
 DTSTART:20270130
 DTEND:20270201
-DTSTAMP:20261231T231107Z
+DTSTAMP:20270101T231607Z
 UID:zwift-robopacer-20270130-20270131-yumi@robopacer
 CATEGORIES:Zwift,Cycling,RoboPacer,Yumi
 DESCRIPTION:Zwift RoboPacer: Yumi (2.9 W/kg\, Cat C)\nPeriod: 2027-01-30 t
